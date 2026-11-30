@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Briefing — November 30, 2026 | marcopapa.ai</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #0a0a0c;
+            --surface: #121216;
+            --border: #2a2a32;
+            --text: #e8e8ec;
+            --text-dim: #8888a0;
+            --accent: #3b82f6;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            min-height: 100vh;
+            line-height: 1.6;
+        }
+        header {
+            border-bottom: 1px solid var(--border);
+            padding: 0 2rem;
+            position: sticky;
+            top: 0;
+            background: rgba(10, 10, 12, 0.92);
+            backdrop-filter: blur(12px);
+            z-index: 100;
+        }
+        .header-inner {
+            max-width: 900px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 64px;
+        }
+        .logo {
+            font-family: 'Space Mono', monospace;
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--text);
+            text-decoration: none;
+        }
+        .logo span { color: var(--accent); }
+        .back-link {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.85rem;
+            color: var(--accent);
+            text-decoration: none;
+        }
+        .back-link:hover { text-decoration: underline; }
+        main {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+        }
+        .briefing-date {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.8rem;
+            color: var(--accent);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 0.8rem;
+        }
+        h1 {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+            letter-spacing: -0.5px;
+        }
+        .briefing-meta {
+            color: var(--text-dim);
+            font-size: 0.9rem;
+            margin-bottom: 2.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid var(--border);
+        }
+        .briefing-meta a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+        .story {
+            margin-bottom: 2rem;
+            padding: 1.5rem;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+        }
+        .story-emoji {
+            font-size: 1.3rem;
+            margin-right: 8px;
+        }
+        .story h3 {
+            font-size: 1.1rem;
+            margin-bottom: 0.6rem;
+            display: inline;
+        }
+        .story p {
+            color: var(--text-dim);
+            line-height: 1.7;
+            margin-top: 0.6rem;
+        }
+        .story-source {
+            margin-top: 0.8rem;
+        }
+        .story-source a {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.8rem;
+            color: var(--accent);
+            text-decoration: none;
+            word-break: break-all;
+        }
+        .story-source a:hover { text-decoration: underline; }
+        .x-post-link {
+            display: inline-block;
+            margin-top: 2rem;
+            font-family: 'Space Mono', monospace;
+            font-size: 0.85rem;
+            color: var(--text);
+            background: var(--surface);
+            border: 1px solid var(--border);
+            padding: 10px 18px;
+            border-radius: 6px;
+            text-decoration: none;
+            transition: all 0.2s;
+        }
+        .x-post-link:hover {
+            border-color: var(--accent);
+        }
+        footer {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem;
+            border-top: 1px solid var(--border);
+            text-align: center;
+        }
+        footer p {
+            font-size: 0.8rem;
+            color: var(--text-dim);
+            font-family: 'Space Mono', monospace;
+        }
+        footer a { color: var(--text-dim); text-decoration: none; }
+        footer a:hover { color: var(--accent); }
+        @media (max-width: 640px) {
+            h1 { font-size: 1.5rem; }
+            .story { padding: 1rem; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-inner">
+            <a href="../" class="logo">marcopapa<span>.ai</span></a>
+            <a href="../#briefings" class="back-link">← All Briefings</a>
+        </div>
+    </header>
+    <main>
+        <div class="briefing-date">November 30, 2026</div>
+        <h1>🤖 AI Briefing</h1>
+        <div class="briefing-meta">
+            10 stories · By <a href="https://x.com/marcopapa99" target="_blank">@marcopapa99</a> · CS Faculty building with AI daily
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🎨</span> NVIDIA Gives Nemotron an Editable Visual Canvas</h3>
+            <p>— Nemotron-Labs-VisualCreation combines an image model with an agent that uses visual tokens and code to produce editable artifacts. The real unlock is not prettier pixels; it is output that can stay inside a production workflow.</p>
+            <div class="story-source">
+                <a href="https://x.com/NVIDIAAI/status/2127086633287840172" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">⚡</span> Inkling 2 Mini Gets a Major DGX Spark Speedup</h3>
+            <p>— The v3 update claims roughly 50–60% higher prefill throughput across long contexts. Local inference is rapidly moving from enthusiast experiment to credible daily infrastructure.</p>
+            <div class="story-source">
+                <a href="https://x.com/MiaAI_lab/status/2127071029084233985" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🦞</span> ClawCon Shenzhen Shows the Agent Ecosystem Going Physical</h3>
+            <p>— OpenClaw’s event brings together agent software, M5Stack hardware, Tencent, Seeed Studio and builders. Agents are becoming a full-stack ecosystem, not another chatbot category.</p>
+            <div class="story-source">
+                <a href="https://x.com/openclaw/status/2127198424063672626" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🍎</span> A 2B Model Gets Pushed on a Single M5 Max</h3>
+            <p>— Ivan Fioravanti is stress-testing Liquid AI’s d1-2B with one forward pass and calibrated probabilities. Small models plus consumer silicon are becoming the underrated path to private, low-latency intelligence.</p>
+            <div class="story-source">
+                <a href="https://x.com/ivanfioravanti/status/2127056476246278282" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🏛️</span> NVIDIA Takes the Agent Pitch to Washington</h3>
+            <p>— NVIDIA is putting agent builders at the center of GTC D.C. The platform battle is shifting from benchmark theater toward deployment, infrastructure and institutional buyers.</p>
+            <div class="story-source">
+                <a href="https://x.com/NVIDIAAI/status/2127189105129799817" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🧹</span> OpenAI Shuts Down Agent Builder Today</h3>
+            <p>— Agent Builder, the Evals dashboard/API and reusable prompt objects reach their November 30 shutdown date, with developers pushed toward the Agents SDK and code-owned prompts. Hosted convenience lost; durable architecture won.</p>
+            <div class="story-source">
+                <a href="https://developers.openai.com/api/docs/deprecations" target="_blank">Source: developers.openai.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🚪</span> Vibe-Coding Startup Rocket Is Shutting Down</h3>
+            <p>— Rocket, an Indian rival to Lovable and Replit, will close December 31 and is telling users to export their work. AI coding has demand, but distribution and unit economics still decide who survives.</p>
+            <div class="story-source">
+                <a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down" target="_blank">Source: techcrunch.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">💸</span> Frontier Models Are Too Expensive for Every Agent Step</h3>
+            <p>— A production pattern is emerging: use cheap models for extraction and routing, reserve frontier intelligence for judgment. The winning agent stack will be an economic router, not a single-model religion.</p>
+            <div class="story-source">
+                <a href="https://venturebeat.com/orchestration/how-to-cut-the-cost-of-running-ai-agents-by-reserving-frontier-models-for-tasks-that-require-judgment" target="_blank">Source: venturebeat.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🎓</span> LAUSD Turns Off Google AI</h3>
+            <p>— The nation’s second-largest school district is the biggest yet to disable Google’s bundled AI features, arguing they hurt learning. Education buyers are drawing a hard line: availability is not the same as pedagogical value.</p>
+            <div class="story-source">
+                <a href="https://www.knau.org/2026-11-29/lausd-becomes-the-largest-school-district-to-join-the-fight-against-google-ai" target="_blank">Source: knau.org →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🔍</span> AI Provenance Flags an Edited Political Photo</h3>
+            <p>— OpenAI’s verification tooling detected AI signals in an image shared by Rep. Ro Khanna, who said AI was used only to blur a private family photo. Provenance can identify processing; it still cannot explain intent without context.</p>
+            <div class="story-source">
+                <a href="https://www.newsweek.com/ro-khanna-admits-using-ai-on-football-photo-after-community-note-12776577" target="_blank">Source: newsweek.com →</a>
+            </div>
+        </div>
+
+
+        <a href="https://x.com/marcopapa99/status/2127327797865861277" target="_blank" class="x-post-link">
+            View original post on X →
+        </a>
+    </main>
+    <footer>
+        <p>© 2026 <a href="../">marcopapa.ai</a></p>
+    </footer>
+</body>
+</html>
