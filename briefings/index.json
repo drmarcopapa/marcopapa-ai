@@ -1,6 +1,17 @@
 {
   "months": [
     {
+      "label": "December 2026",
+      "briefings": [
+        {
+          "date": "December 1, 2026",
+          "file": "2026-12-01.html",
+          "title": "Anthropic Pushes AI Deeper Into Lattice , ChatGPT Turns Four\u2014and Altman Talks Limi, NVIDIA Shows Nemotron Running Browser Wo",
+          "stories": 10
+        }
+      ]
+    },
+    {
       "label": "November 2026",
       "briefings": [
         {
