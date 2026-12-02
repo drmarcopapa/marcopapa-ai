@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Briefing — December 2, 2026 | marcopapa.ai</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #0a0a0c;
+            --surface: #121216;
+            --border: #2a2a32;
+            --text: #e8e8ec;
+            --text-dim: #8888a0;
+            --accent: #3b82f6;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            min-height: 100vh;
+            line-height: 1.6;
+        }
+        header {
+            border-bottom: 1px solid var(--border);
+            padding: 0 2rem;
+            position: sticky;
+            top: 0;
+            background: rgba(10, 10, 12, 0.92);
+            backdrop-filter: blur(12px);
+            z-index: 100;
+        }
+        .header-inner {
+            max-width: 900px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 64px;
+        }
+        .logo {
+            font-family: 'Space Mono', monospace;
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--text);
+            text-decoration: none;
+        }
+        .logo span { color: var(--accent); }
+        .back-link {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.85rem;
+            color: var(--accent);
+            text-decoration: none;
+        }
+        .back-link:hover { text-decoration: underline; }
+        main {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+        }
+        .briefing-date {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.8rem;
+            color: var(--accent);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 0.8rem;
+        }
+        h1 {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+            letter-spacing: -0.5px;
+        }
+        .briefing-meta {
+            color: var(--text-dim);
+            font-size: 0.9rem;
+            margin-bottom: 2.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid var(--border);
+        }
+        .briefing-meta a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+        .story {
+            margin-bottom: 2rem;
+            padding: 1.5rem;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+        }
+        .story-emoji {
+            font-size: 1.3rem;
+            margin-right: 8px;
+        }
+        .story h3 {
+            font-size: 1.1rem;
+            margin-bottom: 0.6rem;
+            display: inline;
+        }
+        .story p {
+            color: var(--text-dim);
+            line-height: 1.7;
+            margin-top: 0.6rem;
+        }
+        .story-source {
+            margin-top: 0.8rem;
+        }
+        .story-source a {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.8rem;
+            color: var(--accent);
+            text-decoration: none;
+            word-break: break-all;
+        }
+        .story-source a:hover { text-decoration: underline; }
+        .x-post-link {
+            display: inline-block;
+            margin-top: 2rem;
+            font-family: 'Space Mono', monospace;
+            font-size: 0.85rem;
+            color: var(--text);
+            background: var(--surface);
+            border: 1px solid var(--border);
+            padding: 10px 18px;
+            border-radius: 6px;
+            text-decoration: none;
+            transition: all 0.2s;
+        }
+        .x-post-link:hover {
+            border-color: var(--accent);
+        }
+        footer {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem;
+            border-top: 1px solid var(--border);
+            text-align: center;
+        }
+        footer p {
+            font-size: 0.8rem;
+            color: var(--text-dim);
+            font-family: 'Space Mono', monospace;
+        }
+        footer a { color: var(--text-dim); text-decoration: none; }
+        footer a:hover { color: var(--accent); }
+        @media (max-width: 640px) {
+            h1 { font-size: 1.5rem; }
+            .story { padding: 1rem; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-inner">
+            <a href="../" class="logo">marcopapa<span>.ai</span></a>
+            <a href="../#briefings" class="back-link">← All Briefings</a>
+        </div>
+    </header>
+    <main>
+        <div class="briefing-date">December 2, 2026</div>
+        <h1>🤖 AI Briefing</h1>
+        <div class="briefing-meta">
+            10 stories · By <a href="https://x.com/marcopapa99" target="_blank">@marcopapa99</a> · CS Faculty building with AI daily
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🧠</span> Amazon Ergo Pushes Open Weights Into the Frontier</h3>
+            <p>— Andrew Ng calls Amazon’s 1.1T-parameter MoE model a major win for open weights. The real pressure point is commercial freedom: builders can fine-tune it, run it locally, or ship it through Bedrock.</p>
+            <div class="story-source">
+                <a href="https://x.com/AndrewYNg/status/2127895067151225017" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">⚖️</span> AI Governance Promises Face a Credibility Test</h3>
+            <p>— Peter Steinberger highlights the gap between safety commitments leaders advocated inside OpenAI and the promises their later companies actually made. Governance rhetoric is cheap; durable, public commitments are the benchmark.</p>
+            <div class="story-source">
+                <a href="https://x.com/steipete/status/2127685497304830237" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🧩</span> NVIDIA Previews Nemotron 4 Super for Agents</h3>
+            <p>— NVIDIA is aiming its next open model directly at coding and enterprise agents, with deployment on customer infrastructure. The 2027 arrival date is distant, but the strategy is clear: own the model-to-infrastructure stack.</p>
+            <div class="story-source">
+                <a href="https://x.com/NVIDIAAI/status/2127873158245998930" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🦞</span> Verified CUDA-X Skills Land in OpenClaw</h3>
+            <p>— OpenClaw says NVIDIA-verified CUDA-X skills improve specialized agent accuracy by 60%. Verified tool knowledge may matter more than another benchmark point once agents touch real production systems.</p>
+            <div class="story-source">
+                <a href="https://x.com/openclaw/status/2127875048057028968" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🛡️</span> NVIDIA Launches Model Risk Bench</h3>
+            <p>— NVIDIA is turning open-model risk evaluation into shared infrastructure rather than a vendor-specific checklist. That is the right direction: open weights need open, reproducible safety evidence.</p>
+            <div class="story-source">
+                <a href="https://x.com/NVIDIAAI/status/2127877629638529107" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🧬</span> NASA Open-Sources BridgeRNA</h3>
+            <p>— NASA’s biological foundation model reconstructs missing gene-expression data and preserves signals useful for cancer-risk research. Open scientific models are becoming research instruments, not just chatbot derivatives.</p>
+            <div class="story-source">
+                <a href="https://science.nasa.gov/science-research/biological-foundation-model-open-source" target="_blank">Source: science.nasa.gov →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">☁️</span> OpenAI and AWS Deepen Their Enterprise Alliance</h3>
+            <p>— OpenAI cyber models are coming to Bedrock alongside credits and jointly staffed deployment teams. The cloud wars are shifting from model access to who can make AI survive contact with enterprise systems.</p>
+            <div class="story-source">
+                <a href="https://openai.com/index/openai-aws-reinvent-2026" target="_blank">Source: openai.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🔬</span> Google’s CellGemma Predicts Treatment Response</h3>
+            <p>— The open model helped identify drugs that could sensitize resistant tumor cells to CAR T therapy, with the finding verified in the lab. That wet-lab validation is the difference between impressive prediction and consequential science.</p>
+            <div class="story-source">
+                <a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma" target="_blank">Source: blog.google →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🐧</span> AI-Assisted Attack Framework Targets Linux</h3>
+            <p>— Microsoft details threat actors using AI-assisted tooling against Linux systems. Agentic capability is lowering the operational cost of attacks, so defenders need automation that moves at machine speed too.</p>
+            <div class="story-source">
+                <a href="https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike" target="_blank">Source: microsoft.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🏭</span> PTC Brings MCP and Agents Into Engineering Workflows</h3>
+            <p>— PTC is adding MCP connectivity, product-aware reasoning, and change agents across its industrial software. MCP’s move into traceable engineering data shows the protocol is becoming enterprise plumbing.</p>
+            <div class="story-source">
+                <a href="https://www.ptc.com/en/news/2026/ptc-redefines-plm-with-embedded-ai-across-product-development-and-product-intelligence-at-ptc-next" target="_blank">Source: ptc.com →</a>
+            </div>
+        </div>
+
+
+        <a href="https://x.com/marcopapa99/status/2128053155024011310" target="_blank" class="x-post-link">
+            View original post on X →
+        </a>
+    </main>
+    <footer>
+        <p>© 2026 <a href="../">marcopapa.ai</a></p>
+    </footer>
+</body>
+</html>
