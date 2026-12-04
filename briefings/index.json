@@ -4,6 +4,12 @@
       "label": "December 2026",
       "briefings": [
         {
+          "date": "December 4, 2026",
+          "file": "2026-12-04.html",
+          "title": "ShellBench Exposes the Agent Reliability, NVIDIA Makes the Practical Case for Open, MiniMax M4 Lands in OpenClaw",
+          "stories": 10
+        },
+        {
           "date": "December 3, 2026",
           "file": "2026-12-03.html",
           "title": "Tech Giants Demand a Post-Quantum Crypto, ChatGPT Dots Lands on Plus and in the EU, Anthropic Starts Measuring AI\u2019s Effect o",
