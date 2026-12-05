@@ -4,6 +4,12 @@
       "label": "December 2026",
       "briefings": [
         {
+          "date": "December 5, 2026",
+          "file": "2026-12-05.html",
+          "title": "Anthropic Opens Its Frontier-Loss Ledger, Qwen4-35B Is Coming for 16GB GPUs, ShellBench Puts Agents on the Command Li",
+          "stories": 10
+        },
+        {
           "date": "December 4, 2026",
           "file": "2026-12-04.html",
           "title": "ShellBench Exposes the Agent Reliability, NVIDIA Makes the Practical Case for Open, MiniMax M4 Lands in OpenClaw",

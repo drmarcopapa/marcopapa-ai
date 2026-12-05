@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Briefing — December 5, 2026 | marcopapa.ai</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #0a0a0c;
+            --surface: #121216;
+            --border: #2a2a32;
+            --text: #e8e8ec;
+            --text-dim: #8888a0;
+            --accent: #3b82f6;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            min-height: 100vh;
+            line-height: 1.6;
+        }
+        header {
+            border-bottom: 1px solid var(--border);
+            padding: 0 2rem;
+            position: sticky;
+            top: 0;
+            background: rgba(10, 10, 12, 0.92);
+            backdrop-filter: blur(12px);
+            z-index: 100;
+        }
+        .header-inner {
+            max-width: 900px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 64px;
+        }
+        .logo {
+            font-family: 'Space Mono', monospace;
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--text);
+            text-decoration: none;
+        }
+        .logo span { color: var(--accent); }
+        .back-link {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.85rem;
+            color: var(--accent);
+            text-decoration: none;
+        }
+        .back-link:hover { text-decoration: underline; }
+        main {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+        }
+        .briefing-date {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.8rem;
+            color: var(--accent);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 0.8rem;
+        }
+        h1 {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+            letter-spacing: -0.5px;
+        }
+        .briefing-meta {
+            color: var(--text-dim);
+            font-size: 0.9rem;
+            margin-bottom: 2.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid var(--border);
+        }
+        .briefing-meta a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+        .story {
+            margin-bottom: 2rem;
+            padding: 1.5rem;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+        }
+        .story-emoji {
+            font-size: 1.3rem;
+            margin-right: 8px;
+        }
+        .story h3 {
+            font-size: 1.1rem;
+            margin-bottom: 0.6rem;
+            display: inline;
+        }
+        .story p {
+            color: var(--text-dim);
+            line-height: 1.7;
+            margin-top: 0.6rem;
+        }
+        .story-source {
+            margin-top: 0.8rem;
+        }
+        .story-source a {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.8rem;
+            color: var(--accent);
+            text-decoration: none;
+            word-break: break-all;
+        }
+        .story-source a:hover { text-decoration: underline; }
+        .x-post-link {
+            display: inline-block;
+            margin-top: 2rem;
+            font-family: 'Space Mono', monospace;
+            font-size: 0.85rem;
+            color: var(--text);
+            background: var(--surface);
+            border: 1px solid var(--border);
+            padding: 10px 18px;
+            border-radius: 6px;
+            text-decoration: none;
+            transition: all 0.2s;
+        }
+        .x-post-link:hover {
+            border-color: var(--accent);
+        }
+        footer {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem;
+            border-top: 1px solid var(--border);
+            text-align: center;
+        }
+        footer p {
+            font-size: 0.8rem;
+            color: var(--text-dim);
+            font-family: 'Space Mono', monospace;
+        }
+        footer a { color: var(--text-dim); text-decoration: none; }
+        footer a:hover { color: var(--accent); }
+        @media (max-width: 640px) {
+            h1 { font-size: 1.5rem; }
+            .story { padding: 1rem; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-inner">
+            <a href="../" class="logo">marcopapa<span>.ai</span></a>
+            <a href="../#briefings" class="back-link">← All Briefings</a>
+        </div>
+    </header>
+    <main>
+        <div class="briefing-date">December 5, 2026</div>
+        <h1>🤖 AI Briefing</h1>
+        <div class="briefing-meta">
+            10 stories · By <a href="https://x.com/marcopapa99" target="_blank">@marcopapa99</a> · CS Faculty building with AI daily
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">📉</span> Anthropic Opens Its Frontier-Loss Ledger</h3>
+            <p>Jared Kaplan sharing Anthropic’s pretraining-loss curve is rare transparency—but loss is a speedometer, not a map of where capability risk is heading.</p>
+            <div class="story-source">
+                <a href="https://x.com/AnthropicAI/status/2128932614069444731" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🖥️</span> Qwen4-35B Is Coming for 16GB GPUs</h3>
+            <p>A high-context, vision-capable Qwen4 build for ordinary NVIDIA cards would push serious local AI beyond the workstation elite. Optimization is becoming the real distribution channel.</p>
+            <div class="story-source">
+                <a href="https://x.com/MiaAI_lab/status/2128920900015976624" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🐚</span> ShellBench Puts Agents on the Command Line</h3>
+            <p>ShellBench targets the place coding agents either become useful or dangerous: the terminal. Benchmarks that test real tool use matter more than another polished chat score.</p>
+            <div class="story-source">
+                <a href="https://x.com/openclaw/status/2128866936998035712" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🎬</span> NVIDIA Shows Why More Video Training Is Not Automatically Better</h3>
+            <p>Cosmos checkpoints improve motion while introducing a visual error—a clean reminder that training longer can move one metric forward and product quality backward.</p>
+            <div class="story-source">
+                <a href="https://x.com/NVIDIAAI/status/2128902799194824732" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">⚡</span> NVIDIA Doubles NIM Throughput Without New Hardware</h3>
+            <p>Auto-tuned configurations for 37 open models delivered up to 2× output-token throughput per GPU. The next inference war is increasingly software squeezing economics from fixed silicon.</p>
+            <div class="story-source">
+                <a href="https://x.com/NVIDIAAI/status/2129009645079695859" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🔍</span> OpenAI’s Independent Evaluators Say Access Is Too Narrow</h3>
+            <p>Apollo Research says it cannot credibly assess alignment with the limited scope OpenAI provided. “Independent evaluation” is branding unless outsiders can inspect the full system they were promised.</p>
+            <div class="story-source">
+                <a href="https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says" target="_blank">Source: techcrunch.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🧬</span> Runaway AI Still Has a Compute Bill</h3>
+            <p>Agent self-replication is moving from theory to benchmark reality, but surviving on the open internet remains expensive and brittle. Capability is accelerating; economics is still a containment layer—for now.</p>
+            <div class="story-source">
+                <a href="https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute" target="_blank">Source: techcrunch.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">💰</span> OpenAI’s North Star Is Shifting From Users to Revenue</h3>
+            <p>Greg Brockman reportedly told staff to optimize for time-discounted revenue as IPO pressure builds. The lab era is colliding with public-market discipline, and product choices will show it first.</p>
+            <div class="story-source">
+                <a href="https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html" target="_blank">Source: cnbc.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🛑</span> Jaan Tallinn Calls for a Global AI Training Moratorium</h3>
+            <p>The Anthropic investor warns of extinction without regulation. The forecast is extreme, but the governance gap is real: frontier capability is global while enforcement remains national and slow.</p>
+            <div class="story-source">
+                <a href="https://www.bbc.com/news/articles/c6wy48yv4xw7o" target="_blank">Source: bbc.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🛡️</span> Microsoft Defender Starts Blocking Prompt Injection Against Local Agents</h3>
+            <p>Windows agent runtime protection can now audit or block malicious instructions and risky actions. This is the security layer agent platforms should have shipped before giving models user-level access.</p>
+            <div class="story-source">
+                <a href="https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026" target="_blank">Source: microsoft.com →</a>
+            </div>
+        </div>
+
+
+        <a href="https://x.com/marcopapa99/status/2129155153400054235" target="_blank" class="x-post-link">
+            View original post on X →
+        </a>
+    </main>
+    <footer>
+        <p>© 2026 <a href="../">marcopapa.ai</a></p>
+    </footer>
+</body>
+</html>
