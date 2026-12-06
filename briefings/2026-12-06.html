@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Briefing — December 6, 2026 | marcopapa.ai</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #0a0a0c;
+            --surface: #121216;
+            --border: #2a2a32;
+            --text: #e8e8ec;
+            --text-dim: #8888a0;
+            --accent: #3b82f6;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            min-height: 100vh;
+            line-height: 1.6;
+        }
+        header {
+            border-bottom: 1px solid var(--border);
+            padding: 0 2rem;
+            position: sticky;
+            top: 0;
+            background: rgba(10, 10, 12, 0.92);
+            backdrop-filter: blur(12px);
+            z-index: 100;
+        }
+        .header-inner {
+            max-width: 900px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 64px;
+        }
+        .logo {
+            font-family: 'Space Mono', monospace;
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--text);
+            text-decoration: none;
+        }
+        .logo span { color: var(--accent); }
+        .back-link {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.85rem;
+            color: var(--accent);
+            text-decoration: none;
+        }
+        .back-link:hover { text-decoration: underline; }
+        main {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+        }
+        .briefing-date {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.8rem;
+            color: var(--accent);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 0.8rem;
+        }
+        h1 {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+            letter-spacing: -0.5px;
+        }
+        .briefing-meta {
+            color: var(--text-dim);
+            font-size: 0.9rem;
+            margin-bottom: 2.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid var(--border);
+        }
+        .briefing-meta a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+        .story {
+            margin-bottom: 2rem;
+            padding: 1.5rem;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+        }
+        .story-emoji {
+            font-size: 1.3rem;
+            margin-right: 8px;
+        }
+        .story h3 {
+            font-size: 1.1rem;
+            margin-bottom: 0.6rem;
+            display: inline;
+        }
+        .story p {
+            color: var(--text-dim);
+            line-height: 1.7;
+            margin-top: 0.6rem;
+        }
+        .story-source {
+            margin-top: 0.8rem;
+        }
+        .story-source a {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.8rem;
+            color: var(--accent);
+            text-decoration: none;
+            word-break: break-all;
+        }
+        .story-source a:hover { text-decoration: underline; }
+        .x-post-link {
+            display: inline-block;
+            margin-top: 2rem;
+            font-family: 'Space Mono', monospace;
+            font-size: 0.85rem;
+            color: var(--text);
+            background: var(--surface);
+            border: 1px solid var(--border);
+            padding: 10px 18px;
+            border-radius: 6px;
+            text-decoration: none;
+            transition: all 0.2s;
+        }
+        .x-post-link:hover {
+            border-color: var(--accent);
+        }
+        footer {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem;
+            border-top: 1px solid var(--border);
+            text-align: center;
+        }
+        footer p {
+            font-size: 0.8rem;
+            color: var(--text-dim);
+            font-family: 'Space Mono', monospace;
+        }
+        footer a { color: var(--text-dim); text-decoration: none; }
+        footer a:hover { color: var(--accent); }
+        @media (max-width: 640px) {
+            h1 { font-size: 1.5rem; }
+            .story { padding: 1rem; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-inner">
+            <a href="../" class="logo">marcopapa<span>.ai</span></a>
+            <a href="../#briefings" class="back-link">← All Briefings</a>
+        </div>
+    </header>
+    <main>
+        <div class="briefing-date">December 6, 2026</div>
+        <h1>🤖 AI Briefing</h1>
+        <div class="briefing-meta">
+            10 stories · By <a href="https://x.com/marcopapa99" target="_blank">@marcopapa99</a> · CS Faculty building with AI daily
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🔐</span> Anthropic and OpenAI Find Weaknesses in Internet Cryptography</h3>
+            <p>Unreleased models are now surfacing flaws in foundational math, not just software bugs. The “no immediate threat” line buys time—not complacency—for post-quantum migration.</p>
+            <div class="story-source">
+                <a href="https://x.com/AnthropicAI/status/2129264898932899987" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">💬</span> Agents Can Read iMessage and WhatsApp Without Computer Use</h3>
+            <p>OpenClaw’s new crawlers let agents query local message stores directly. This is the useful-agent future—and exactly why local permissions and auditability must become first-class product features.</p>
+            <div class="story-source">
+                <a href="https://x.com/steipete/status/2129329840520339954" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🗄️</span> Frontier Models Are Skipping the CLI and Opening SQLite Directly</h3>
+            <p>The bitter lesson is hitting agent tooling: smart models increasingly route around wrappers and inspect the underlying data. Thin tools survive only if they add safety, speed or observability.</p>
+            <div class="story-source">
+                <a href="https://x.com/steipete/status/2129344796506657146" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🖥️</span> Qwen4-35B Targets 16 GB Consumer GPUs</h3>
+            <p>If the claim holds up, serious local AI is moving from workstation luxury to enthusiast default. Memory efficiency may matter more for adoption than another benchmark point.</p>
+            <div class="story-source">
+                <a href="https://x.com/MiaAI_lab/status/2129222860090536097" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🦞</span> Tencent Backs the OpenClaw Foundation</h3>
+            <p>Tencent joining the donor roster is a meaningful vote for open-source agents. The next test is whether foundation funding preserves independence while scaling the ecosystem.</p>
+            <div class="story-source">
+                <a href="https://x.com/openclaw/status/2129415357131845854" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🕵️</span> MI6 Chief Warns of Broad AI-Driven Cyber Disruption</h3>
+            <p>Intelligence leaders are shifting from hypothetical risk to operational warning. Labs asking to self-regulate should expect governments to demand real testing access.</p>
+            <div class="story-source">
+                <a href="https://apnews.com/article/qatar-doha-forum-ai-mi6-metreweli-0bed11c8e8a1962f0fe7afad612bf75e" target="_blank">Source: apnews.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🧒</span> Character.AI Sale Fight Puts User Data Under the Microscope</h3>
+            <p>Bankruptcy turns privacy promises into negotiable assets, especially when minors’ data is involved. Consumer AI companies need deletion and transfer rules that survive the company itself.</p>
+            <div class="story-source">
+                <a href="https://ppc.land/disney-can-walk-from-character-ai-deal-on-dec-23-company-tells-judge" target="_blank">Source: ppc.land →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">✈️</span> Capital One Acquires AI Travel Startup Outfit Labs</h3>
+            <p>This looks like an acqui-hire, but the strategy is bigger: banks want to own the recommendation layer around travel spending. Generic trip planners are becoming features, not companies.</p>
+            <div class="story-source">
+                <a href="https://skift.com/2026/12/05/capital-one-acquired-ai-travel-startup-outfit-labs-scoop" target="_blank">Source: skift.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">📦</span> Amazon’s Ergo Pushes Open Models Onto Trainium</h3>
+            <p>Ergo is less about beating every frontier benchmark than breaking Nvidia’s inference monopoly. Cheap, vertically integrated models will pressure both chip margins and premium API pricing.</p>
+            <div class="story-source">
+                <a href="https://www.fool.com/investing/2026/12/05/amazon-just-launched-a-frontier-ai-model-that-runs-entirely-on-its-own-chips-here-s-what-that-means-for-nvidia-investors" target="_blank">Source: fool.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🤖</span> CES 2027 Expands Its Bet on Physical AI</h3>
+            <p>With 50,000 square feet for robotics and Agility’s CEO keynoting, humanoids are leaving demo status behind. The real race is now deployment economics, not stage choreography.</p>
+            <div class="story-source">
+                <a href="https://roboticsandautomationnews.com/2026/12/06/agility-robotics-ceo-peggy-johnson-to-keynote-ces-2027-as-robotics-takes-center-stage/108140/" target="_blank">Source: roboticsandautomationnews.com →</a>
+            </div>
+        </div>
+
+
+        <a href="https://x.com/marcopapa99/status/2129503608907653372" target="_blank" class="x-post-link">
+            View original post on X →
+        </a>
+    </main>
+    <footer>
+        <p>© 2026 <a href="../">marcopapa.ai</a></p>
+    </footer>
+</body>
+</html>

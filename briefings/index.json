@@ -4,6 +4,12 @@
       "label": "December 2026",
       "briefings": [
         {
+          "date": "December 6, 2026",
+          "file": "2026-12-06.html",
+          "title": "Anthropic and OpenAI Find Weaknesses in , Agents Can Read iMessage and WhatsApp Wi, Frontier Models Are Skipping the CLI and",
+          "stories": 10
+        },
+        {
           "date": "December 5, 2026",
           "file": "2026-12-05.html",
           "title": "Anthropic Opens Its Frontier-Loss Ledger, Qwen4-35B Is Coming for 16GB GPUs, ShellBench Puts Agents on the Command Li",
