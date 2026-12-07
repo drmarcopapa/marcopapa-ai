@@ -4,6 +4,12 @@
       "label": "December 2026",
       "briefings": [
         {
+          "date": "December 7, 2026",
+          "file": "2026-12-07.html",
+          "title": "Altman Pitches ChatGPT as a Money-Saving, NVIDIA Teases Open Nemotron Decision Mod, OpenClaw Turns Better Prompting Into a P",
+          "stories": 10
+        },
+        {
           "date": "December 6, 2026",
           "file": "2026-12-06.html",
           "title": "Anthropic and OpenAI Find Weaknesses in , Agents Can Read iMessage and WhatsApp Wi, Frontier Models Are Skipping the CLI and",
