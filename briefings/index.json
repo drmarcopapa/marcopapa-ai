@@ -4,6 +4,12 @@
       "label": "December 2026",
       "briefings": [
         {
+          "date": "December 8, 2026",
+          "file": "2026-12-08.html",
+          "title": "Andrew Ng Turns Agent Harnesses Into a D, OpenClaw Adds an Advisor for Long Agent , NVIDIA Keeps Betting on Open Models",
+          "stories": 10
+        },
+        {
           "date": "December 7, 2026",
           "file": "2026-12-07.html",
           "title": "Altman Pitches ChatGPT as a Money-Saving, NVIDIA Teases Open Nemotron Decision Mod, OpenClaw Turns Better Prompting Into a P",
