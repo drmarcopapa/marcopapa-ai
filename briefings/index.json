@@ -4,6 +4,12 @@
       "label": "December 2026",
       "briefings": [
         {
+          "date": "December 9, 2026",
+          "file": "2026-12-09.html",
+          "title": "Claude Finds a Dwarf Planet Candidate, NVIDIA Puts Perplexity Agents to Work In, NVIDIA\u2019s STRATA Targets Global Extreme-R",
+          "stories": 10
+        },
+        {
           "date": "December 8, 2026",
           "file": "2026-12-08.html",
           "title": "Andrew Ng Turns Agent Harnesses Into a D, OpenClaw Adds an Advisor for Long Agent , NVIDIA Keeps Betting on Open Models",

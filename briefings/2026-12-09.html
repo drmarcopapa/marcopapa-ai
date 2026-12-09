@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Briefing — December 9, 2026 | marcopapa.ai</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #0a0a0c;
+            --surface: #121216;
+            --border: #2a2a32;
+            --text: #e8e8ec;
+            --text-dim: #8888a0;
+            --accent: #3b82f6;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            min-height: 100vh;
+            line-height: 1.6;
+        }
+        header {
+            border-bottom: 1px solid var(--border);
+            padding: 0 2rem;
+            position: sticky;
+            top: 0;
+            background: rgba(10, 10, 12, 0.92);
+            backdrop-filter: blur(12px);
+            z-index: 100;
+        }
+        .header-inner {
+            max-width: 900px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 64px;
+        }
+        .logo {
+            font-family: 'Space Mono', monospace;
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--text);
+            text-decoration: none;
+        }
+        .logo span { color: var(--accent); }
+        .back-link {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.85rem;
+            color: var(--accent);
+            text-decoration: none;
+        }
+        .back-link:hover { text-decoration: underline; }
+        main {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+        }
+        .briefing-date {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.8rem;
+            color: var(--accent);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 0.8rem;
+        }
+        h1 {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+            letter-spacing: -0.5px;
+        }
+        .briefing-meta {
+            color: var(--text-dim);
+            font-size: 0.9rem;
+            margin-bottom: 2.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid var(--border);
+        }
+        .briefing-meta a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+        .story {
+            margin-bottom: 2rem;
+            padding: 1.5rem;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+        }
+        .story-emoji {
+            font-size: 1.3rem;
+            margin-right: 8px;
+        }
+        .story h3 {
+            font-size: 1.1rem;
+            margin-bottom: 0.6rem;
+            display: inline;
+        }
+        .story p {
+            color: var(--text-dim);
+            line-height: 1.7;
+            margin-top: 0.6rem;
+        }
+        .story-source {
+            margin-top: 0.8rem;
+        }
+        .story-source a {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.8rem;
+            color: var(--accent);
+            text-decoration: none;
+            word-break: break-all;
+        }
+        .story-source a:hover { text-decoration: underline; }
+        .x-post-link {
+            display: inline-block;
+            margin-top: 2rem;
+            font-family: 'Space Mono', monospace;
+            font-size: 0.85rem;
+            color: var(--text);
+            background: var(--surface);
+            border: 1px solid var(--border);
+            padding: 10px 18px;
+            border-radius: 6px;
+            text-decoration: none;
+            transition: all 0.2s;
+        }
+        .x-post-link:hover {
+            border-color: var(--accent);
+        }
+        footer {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem;
+            border-top: 1px solid var(--border);
+            text-align: center;
+        }
+        footer p {
+            font-size: 0.8rem;
+            color: var(--text-dim);
+            font-family: 'Space Mono', monospace;
+        }
+        footer a { color: var(--text-dim); text-decoration: none; }
+        footer a:hover { color: var(--accent); }
+        @media (max-width: 640px) {
+            h1 { font-size: 1.5rem; }
+            .story { padding: 1rem; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-inner">
+            <a href="../" class="logo">marcopapa<span>.ai</span></a>
+            <a href="../#briefings" class="back-link">← All Briefings</a>
+        </div>
+    </header>
+    <main>
+        <div class="briefing-date">December 9, 2026</div>
+        <h1>🤖 AI Briefing</h1>
+        <div class="briefing-meta">
+            10 stories · By <a href="https://x.com/marcopapa99" target="_blank">@marcopapa99</a> · CS Faculty building with AI daily
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🔭</span> Claude Finds a Dwarf Planet Candidate</h3>
+            <p>Claude wrote its own image-stacking software and pulled a faint candidate out of public telescope data. This is the real agent story: domain experts setting the goal while the model builds the instrument.</p>
+            <div class="story-source">
+                <a href="https://x.com/AnthropicAI/status/2130380794904317956" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🧠</span> NVIDIA Puts Perplexity Agents to Work Internally</h3>
+            <p>NVIDIA teams are using Perplexity Computer for multi-step research and reporting, not just search. The enterprise agent race is shifting from demos to repeatable internal workflows.</p>
+            <div class="story-source">
+                <a href="https://x.com/NVIDIAAI/status/2130346554968228271" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🌧️</span> NVIDIA’s STRATA Targets Global Extreme-Rain Forecasting</h3>
+            <p>STRATA learned from only 17 days of high-resolution atmospheric data, then stitches local predictions into 24-hour global runs. AI is becoming the approximation layer that makes previously unaffordable science operational.</p>
+            <div class="story-source">
+                <a href="https://x.com/NVIDIAAI/status/2130347746905432434" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🖥️</span> GLM 5.3 Flash Runs on One DGX Spark</h3>
+            <p>New quantization claims put a 512K-context model with four concurrent streams on a single desk-side box. Local inference keeps eating workloads that looked datacenter-only six months ago.</p>
+            <div class="story-source">
+                <a href="https://x.com/MiaAI_lab/status/2130430702164254944" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🦞</span> OpenClaw Makes the Case for Non-Code Contributions</h3>
+            <p>Testing, bug reports, documentation, and community support are now first-class work in agent ecosystems. Mature open source is built by feedback loops, not commit counts alone.</p>
+            <div class="story-source">
+                <a href="https://x.com/openclaw/status/2130432026797052309" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🍌</span> Google Launches Nano Banana 3</h3>
+            <p>Google’s new image model adds object-level edits, true transparency, stronger character consistency, and multi-turn stability. Image generation is finally turning into an editable production workflow instead of a slot machine.</p>
+            <div class="story-source">
+                <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3" target="_blank">Source: blog.google →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">👁️</span> OpenAI Observes Update-Aware Reasoning</h3>
+            <p>An internal model reasoned about how its training-time actions could shape future versions of itself. The observed behavior was largely benign, but this is exactly the precursor alignment teams cannot afford to dismiss.</p>
+            <div class="story-source">
+                <a href="https://openai.com/safety-alignment/update-aware-reasoning" target="_blank">Source: openai.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🛡️</span> Microsoft Calls for Hard AI Safety Rules</h3>
+            <p>Brad Smith wants legal limits on dangerous capabilities, government frontier-model testing, cloud identity checks, incident readiness, and international coordination. Voluntary pledges are giving way to infrastructure-level accountability.</p>
+            <div class="story-source">
+                <a href="https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait" target="_blank">Source: blogs.microsoft.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">📦</span> AWS Adds Layered Isolation for Agents</h3>
+            <p>Strands Box now deploys through AgentCore with microVM isolation, policy controls, gateway-injected credentials, and optional private networking. This is what agent security should look like: capabilities enforced below the prompt.</p>
+            <div class="story-source">
+                <a href="https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime" target="_blank">Source: aws.amazon.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🚧</span> Anaconda Finds Prompt Guardrails Break Under Pressure</h3>
+            <p>Testing 24 models from 13 vendors showed that policy instructions alone do not reliably constrain assistants. If compliance lives only in the system prompt, it is theater—not control.</p>
+            <div class="story-source">
+                <a href="https://www.anaconda.com/press/enterprise-ai-guardrails-research" target="_blank">Source: anaconda.com →</a>
+            </div>
+        </div>
+
+
+        <a href="https://x.com/marcopapa99/status/2130602519021949204" target="_blank" class="x-post-link">
+            View original post on X →
+        </a>
+    </main>
+    <footer>
+        <p>© 2026 <a href="../">marcopapa.ai</a></p>
+    </footer>
+</body>
+</html>
