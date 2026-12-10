@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Briefing — December 10, 2026 | marcopapa.ai</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #0a0a0c;
+            --surface: #121216;
+            --border: #2a2a32;
+            --text: #e8e8ec;
+            --text-dim: #8888a0;
+            --accent: #3b82f6;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            min-height: 100vh;
+            line-height: 1.6;
+        }
+        header {
+            border-bottom: 1px solid var(--border);
+            padding: 0 2rem;
+            position: sticky;
+            top: 0;
+            background: rgba(10, 10, 12, 0.92);
+            backdrop-filter: blur(12px);
+            z-index: 100;
+        }
+        .header-inner {
+            max-width: 900px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 64px;
+        }
+        .logo {
+            font-family: 'Space Mono', monospace;
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--text);
+            text-decoration: none;
+        }
+        .logo span { color: var(--accent); }
+        .back-link {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.85rem;
+            color: var(--accent);
+            text-decoration: none;
+        }
+        .back-link:hover { text-decoration: underline; }
+        main {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+        }
+        .briefing-date {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.8rem;
+            color: var(--accent);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 0.8rem;
+        }
+        h1 {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+            letter-spacing: -0.5px;
+        }
+        .briefing-meta {
+            color: var(--text-dim);
+            font-size: 0.9rem;
+            margin-bottom: 2.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid var(--border);
+        }
+        .briefing-meta a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+        .story {
+            margin-bottom: 2rem;
+            padding: 1.5rem;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+        }
+        .story-emoji {
+            font-size: 1.3rem;
+            margin-right: 8px;
+        }
+        .story h3 {
+            font-size: 1.1rem;
+            margin-bottom: 0.6rem;
+            display: inline;
+        }
+        .story p {
+            color: var(--text-dim);
+            line-height: 1.7;
+            margin-top: 0.6rem;
+        }
+        .story-source {
+            margin-top: 0.8rem;
+        }
+        .story-source a {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.8rem;
+            color: var(--accent);
+            text-decoration: none;
+            word-break: break-all;
+        }
+        .story-source a:hover { text-decoration: underline; }
+        .x-post-link {
+            display: inline-block;
+            margin-top: 2rem;
+            font-family: 'Space Mono', monospace;
+            font-size: 0.85rem;
+            color: var(--text);
+            background: var(--surface);
+            border: 1px solid var(--border);
+            padding: 10px 18px;
+            border-radius: 6px;
+            text-decoration: none;
+            transition: all 0.2s;
+        }
+        .x-post-link:hover {
+            border-color: var(--accent);
+        }
+        footer {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem;
+            border-top: 1px solid var(--border);
+            text-align: center;
+        }
+        footer p {
+            font-size: 0.8rem;
+            color: var(--text-dim);
+            font-family: 'Space Mono', monospace;
+        }
+        footer a { color: var(--text-dim); text-decoration: none; }
+        footer a:hover { color: var(--accent); }
+        @media (max-width: 640px) {
+            h1 { font-size: 1.5rem; }
+            .story { padding: 1rem; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-inner">
+            <a href="../" class="logo">marcopapa<span>.ai</span></a>
+            <a href="../#briefings" class="back-link">← All Briefings</a>
+        </div>
+    </header>
+    <main>
+        <div class="briefing-date">December 10, 2026</div>
+        <h1>🤖 AI Briefing</h1>
+        <div class="briefing-meta">
+            10 stories · By <a href="https://x.com/marcopapa99" target="_blank">@marcopapa99</a> · CS Faculty building with AI daily
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🧬</span> Anthropic Links Pretraining Data to Misalignment</h3>
+            <p>— The alignment debate is moving upstream: if risky behavior is baked in during pretraining, post-training guardrails are cleanup, not prevention. Dataset governance is becoming a core safety layer.</p>
+            <div class="story-source">
+                <a href="https://x.com/AnthropicAI/status/2130790798488994004" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🔌</span> Google AI Ultra Lands in OpenClaw</h3>
+            <p>— Official Google DeepMind support turns a consumer subscription into agent infrastructure inside OpenClaw 12.6+. Model access is rapidly becoming a portability feature, not a platform moat.</p>
+            <div class="story-source">
+                <a href="https://x.com/openclaw/status/2130793311766233305" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🦞</span> OpenClaw 2026.12.6 Ships a Stability Push</h3>
+            <p>— Recovery, scheduled tasks, and messaging are not glamorous, but they are exactly what separates a demo agent from dependable daily infrastructure. The 217-contributor release signals real ecosystem scale.</p>
+            <div class="story-source">
+                <a href="https://x.com/openclaw/status/2130678868876870046" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🛡️</span> Claude Agents Move Behind the Enterprise Firewall</h3>
+            <p>— NVIDIA OpenShell lets cloud-managed Claude agents operate inside private networks while enterprises retain control of credentials and session logs. Secure execution boundaries, not smarter prompts, will unlock serious agent adoption.</p>
+            <div class="story-source">
+                <a href="https://x.com/NVIDIAAI/status/2130766041290866764" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">⚙️</span> CUDA 13.5 Keeps the AI Stack Moving</h3>
+            <p>— CUDA releases remain the quiet leverage behind every flashy model launch. NVIDIA’s real moat is still the software cadence that keeps developers tied to its compute.</p>
+            <div class="story-source">
+                <a href="https://x.com/NVIDIAAI/status/2130739424023482779" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🌍</span> OpenAI Publishes Hard Numbers on Inference Footprint</h3>
+            <p>— OpenAI estimates a median query used 0.33 watt-hours of electricity and 0.002 milliliters of onsite water in July. Measured disclosure beats viral guesswork, but system-wide impact still scales with explosive demand.</p>
+            <div class="story-source">
+                <a href="https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf" target="_blank">Source: cdn.openai.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🧑‍💼</span> Google Takes Gemini Agent Global for Business</h3>
+            <p>— Google is pushing agents directly into the apps where work already happens, with multi-step execution across enterprise context. Distribution through Workspace may matter more than another benchmark win.</p>
+            <div class="story-source">
+                <a href="https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion" target="_blank">Source: blog.google →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">📊</span> Google Opens AI Search Performance Data by API</h3>
+            <p>— Search Console can now expose clicks, impressions, and CTR from generative AI surfaces programmatically. AI discovery is finally becoming measurable enough to manage, even if query-level visibility remains limited.</p>
+            <div class="story-source">
+                <a href="https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms" target="_blank">Source: developers.google.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">💳</span> AWS Gives Shopping Agents a Checkout Button</h3>
+            <p>— AgentCore Payments now supports Stripe, PayPal, and Amazon Pay with buyer approval locked into the transaction. The agent economy gets real when software can close a sale safely, not merely recommend one.</p>
+            <div class="story-source">
+                <a href="https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay" target="_blank">Source: aws.amazon.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🔎</span> Exa Raises $500M to Build Search for Agents</h3>
+            <p>— A $7 billion valuation says investors believe machine customers need a different information layer than humans. Search is being rebuilt as agent infrastructure, and incumbents should take that seriously.</p>
+            <div class="story-source">
+                <a href="https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months" target="_blank">Source: techcrunch.com →</a>
+            </div>
+        </div>
+
+
+        <a href="https://x.com/marcopapa99/status/2130952630814089559" target="_blank" class="x-post-link">
+            View original post on X →
+        </a>
+    </main>
+    <footer>
+        <p>© 2026 <a href="../">marcopapa.ai</a></p>
+    </footer>
+</body>
+</html>
