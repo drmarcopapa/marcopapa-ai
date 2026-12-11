@@ -4,6 +4,12 @@
       "label": "December 2026",
       "briefings": [
         {
+          "date": "December 11, 2026",
+          "file": "2026-12-11.html",
+          "title": "Anthropic Raises Its Own Risk Estimate, Anthropic Publishes 187,098 AI Conversat, Andrew Ng Bets on Making Humans Smarter ",
+          "stories": 10
+        },
+        {
           "date": "December 10, 2026",
           "file": "2026-12-10.html",
           "title": "Anthropic Links Pretraining Data to Misa, Google AI Ultra Lands in OpenClaw, OpenClaw 2026.12.6 Ships a Stability Pus",

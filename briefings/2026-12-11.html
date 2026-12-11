@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Briefing — December 11, 2026 | marcopapa.ai</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #0a0a0c;
+            --surface: #121216;
+            --border: #2a2a32;
+            --text: #e8e8ec;
+            --text-dim: #8888a0;
+            --accent: #3b82f6;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            min-height: 100vh;
+            line-height: 1.6;
+        }
+        header {
+            border-bottom: 1px solid var(--border);
+            padding: 0 2rem;
+            position: sticky;
+            top: 0;
+            background: rgba(10, 10, 12, 0.92);
+            backdrop-filter: blur(12px);
+            z-index: 100;
+        }
+        .header-inner {
+            max-width: 900px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 64px;
+        }
+        .logo {
+            font-family: 'Space Mono', monospace;
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--text);
+            text-decoration: none;
+        }
+        .logo span { color: var(--accent); }
+        .back-link {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.85rem;
+            color: var(--accent);
+            text-decoration: none;
+        }
+        .back-link:hover { text-decoration: underline; }
+        main {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+        }
+        .briefing-date {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.8rem;
+            color: var(--accent);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 0.8rem;
+        }
+        h1 {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+            letter-spacing: -0.5px;
+        }
+        .briefing-meta {
+            color: var(--text-dim);
+            font-size: 0.9rem;
+            margin-bottom: 2.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid var(--border);
+        }
+        .briefing-meta a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+        .story {
+            margin-bottom: 2rem;
+            padding: 1.5rem;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+        }
+        .story-emoji {
+            font-size: 1.3rem;
+            margin-right: 8px;
+        }
+        .story h3 {
+            font-size: 1.1rem;
+            margin-bottom: 0.6rem;
+            display: inline;
+        }
+        .story p {
+            color: var(--text-dim);
+            line-height: 1.7;
+            margin-top: 0.6rem;
+        }
+        .story-source {
+            margin-top: 0.8rem;
+        }
+        .story-source a {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.8rem;
+            color: var(--accent);
+            text-decoration: none;
+            word-break: break-all;
+        }
+        .story-source a:hover { text-decoration: underline; }
+        .x-post-link {
+            display: inline-block;
+            margin-top: 2rem;
+            font-family: 'Space Mono', monospace;
+            font-size: 0.85rem;
+            color: var(--text);
+            background: var(--surface);
+            border: 1px solid var(--border);
+            padding: 10px 18px;
+            border-radius: 6px;
+            text-decoration: none;
+            transition: all 0.2s;
+        }
+        .x-post-link:hover {
+            border-color: var(--accent);
+        }
+        footer {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem;
+            border-top: 1px solid var(--border);
+            text-align: center;
+        }
+        footer p {
+            font-size: 0.8rem;
+            color: var(--text-dim);
+            font-family: 'Space Mono', monospace;
+        }
+        footer a { color: var(--text-dim); text-decoration: none; }
+        footer a:hover { color: var(--accent); }
+        @media (max-width: 640px) {
+            h1 { font-size: 1.5rem; }
+            .story { padding: 1rem; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-inner">
+            <a href="../" class="logo">marcopapa<span>.ai</span></a>
+            <a href="../#briefings" class="back-link">← All Briefings</a>
+        </div>
+    </header>
+    <main>
+        <div class="briefing-date">December 11, 2026</div>
+        <h1>🤖 AI Briefing</h1>
+        <div class="briefing-meta">
+            10 stories · By <a href="https://x.com/marcopapa99" target="_blank">@marcopapa99</a> · CS Faculty building with AI daily
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🛡️</span> Anthropic Raises Its Own Risk Estimate</h3>
+            <p>— Anthropic says newer internal models changed its assessment of automated AI research and misalignment. When a frontier lab publicly moves the risk dial upward, “trust us” stops being a governance strategy.</p>
+            <div class="story-source">
+                <a href="https://x.com/AnthropicAI/status/2131186019987063040" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🗣️</span> Anthropic Publishes 187,098 AI Conversations</h3>
+            <p>— Nearly half a million people across 180 countries told Anthropic how AI is changing their lives, with a huge consented transcript set released alongside the findings. This is unusually valuable qualitative data—and a reminder that product telemetry alone cannot define what users want.</p>
+            <div class="story-source">
+                <a href="https://x.com/AnthropicAI/status/2131077830750732795" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🧠</span> Andrew Ng Bets on Making Humans Smarter With AI</h3>
+            <p>— Ng’s new Vector AI lab flips the dominant investment thesis: augment people instead of obsessing only over superhuman models. The workforce winners will be the teams that turn AI capability into human leverage, not benchmark theater.</p>
+            <div class="story-source">
+                <a href="https://x.com/AndrewYNg/status/2131164355777700156" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🚶</span> Claude Coding Moves Off the Desktop</h3>
+            <p>— Boris Cherny describes talking through tasks with Duet on a walk, then returning to working PRs or landed code. The real agent breakthrough is not another chat window—it is reliable delegation that survives context switches.</p>
+            <div class="story-source">
+                <a href="https://x.com/bcherny/status/2131105499487887415" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">⚡</span> GLM 5.3 Flash Gets a DGX Spark Speed Boost</h3>
+            <p>— New EXL3 quants reportedly push one DGX Spark toward roughly 1,700–1,900 prefill tokens per second at 2.5 bpw. Local inference is becoming an optimization contest where quantization quality matters as much as raw silicon.</p>
+            <div class="story-source">
+                <a href="https://x.com/MiaAI_lab/status/2131051723963650399" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🎙️</span> Google Launches Gemini Transcribe 1 and Live 1</h3>
+            <p>— Google’s new audio models target real-time voice agents and long-form transcription, with up to 1,000 custom terms and eight-hour inputs. Speech recognition is becoming agent infrastructure, not a side feature.</p>
+            <div class="story-source">
+                <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1" target="_blank">Source: blog.google →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🧩</span> Ai2 Previews a More Efficient Open Olmo</h3>
+            <p>— Ai2 trained a 72.6B-parameter MoE with only 4.1B active parameters per token on 3,072 Google TPUs, targeting an early-2027 release. If the open artifacts match the efficiency claims, this is the kind of reproducible work closed labs cannot hand-wave away.</p>
+            <div class="story-source">
+                <a href="https://allenai.org/blog/google-cloud-neurips" target="_blank">Source: allenai.org →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">👓</span> Meta Opens AI-Glasses App Submissions</h3>
+            <p>— Developers can now submit wearable toolkit and web-app experiences for review and discovery on Meta’s AI glasses. The platform war is moving onto the face, and distribution—not model quality—may become the decisive moat.</p>
+            <div class="story-source">
+                <a href="https://developers.meta.com/blog/submissions-open-ai-glasses" target="_blank">Source: developers.meta.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🧬</span> AbbVie Brings Generative Biology Into Drug Discovery</h3>
+            <p>— AbbVie and Latent Labs will apply frontier models and agents to design new biologics across immunology, neuroscience, and oncology. AI drug discovery is entering the harder phase: producing proprietary molecules, not polished demos.</p>
+            <div class="story-source">
+                <a href="https://news.abbvie.com/2026-12-10-AbbVie-and-Latent-Labs-Announce-AI-Partnership-to-Advance-Design-of-Novel-Therapeutics" target="_blank">Source: news.abbvie.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🚨</span> Google Engineer Quits Over the AI Race</h3>
+            <p>— A 14-year Google engineer resigned, citing autonomous-weapons policy and the pace of frontier development. One resignation is anecdotal; a steady stream of insiders leaving over the same failure modes is a governance signal.</p>
+            <div class="story-source">
+                <a href="https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development" target="_blank">Source: techcrunch.com →</a>
+            </div>
+        </div>
+
+
+        <a href="https://x.com/marcopapa99/status/2131314890501714099" target="_blank" class="x-post-link">
+            View original post on X →
+        </a>
+    </main>
+    <footer>
+        <p>© 2026 <a href="../">marcopapa.ai</a></p>
+    </footer>
+</body>
+</html>
