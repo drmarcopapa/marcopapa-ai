@@ -4,6 +4,12 @@
       "label": "December 2026",
       "briefings": [
         {
+          "date": "December 12, 2026",
+          "file": "2026-12-12.html",
+          "title": "GPT-6.3 Astra Lands With an Apology Bake, NVIDIA Makes the Open-Source Case in Fiv, Anthropic Opens the Lab With a Podcast",
+          "stories": 10
+        },
+        {
           "date": "December 11, 2026",
           "file": "2026-12-11.html",
           "title": "Anthropic Raises Its Own Risk Estimate, Anthropic Publishes 187,098 AI Conversat, Andrew Ng Bets on Making Humans Smarter ",
