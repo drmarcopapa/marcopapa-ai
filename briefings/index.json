@@ -4,6 +4,12 @@
       "label": "December 2026",
       "briefings": [
         {
+          "date": "December 13, 2026",
+          "file": "2026-12-13.html",
+          "title": "GPT-6.3 Astra Pushes Agents Into Real Wo, Open Weights Become a Free-Speech Fight, GLM 5.3 Enters the Hugging Face Defense ",
+          "stories": 10
+        },
+        {
           "date": "December 12, 2026",
           "file": "2026-12-12.html",
           "title": "GPT-6.3 Astra Lands With an Apology Bake, NVIDIA Makes the Open-Source Case in Fiv, Anthropic Opens the Lab With a Podcast",
