@@ -4,6 +4,12 @@
       "label": "December 2026",
       "briefings": [
         {
+          "date": "December 14, 2026",
+          "file": "2026-12-14.html",
+          "title": "Apple\u2019s AI Distribution Moat Has an Expi, Qwen4 35B Is Emerging as the Local-Model, A Coding Agent Built a Real-Time WebGPU ",
+          "stories": 10
+        },
+        {
           "date": "December 13, 2026",
           "file": "2026-12-13.html",
           "title": "GPT-6.3 Astra Pushes Agents Into Real Wo, Open Weights Become a Free-Speech Fight, GLM 5.3 Enters the Hugging Face Defense ",

@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Briefing — December 14, 2026 | marcopapa.ai</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #0a0a0c;
+            --surface: #121216;
+            --border: #2a2a32;
+            --text: #e8e8ec;
+            --text-dim: #8888a0;
+            --accent: #3b82f6;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            min-height: 100vh;
+            line-height: 1.6;
+        }
+        header {
+            border-bottom: 1px solid var(--border);
+            padding: 0 2rem;
+            position: sticky;
+            top: 0;
+            background: rgba(10, 10, 12, 0.92);
+            backdrop-filter: blur(12px);
+            z-index: 100;
+        }
+        .header-inner {
+            max-width: 900px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 64px;
+        }
+        .logo {
+            font-family: 'Space Mono', monospace;
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--text);
+            text-decoration: none;
+        }
+        .logo span { color: var(--accent); }
+        .back-link {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.85rem;
+            color: var(--accent);
+            text-decoration: none;
+        }
+        .back-link:hover { text-decoration: underline; }
+        main {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+        }
+        .briefing-date {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.8rem;
+            color: var(--accent);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 0.8rem;
+        }
+        h1 {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+            letter-spacing: -0.5px;
+        }
+        .briefing-meta {
+            color: var(--text-dim);
+            font-size: 0.9rem;
+            margin-bottom: 2.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid var(--border);
+        }
+        .briefing-meta a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+        .story {
+            margin-bottom: 2rem;
+            padding: 1.5rem;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+        }
+        .story-emoji {
+            font-size: 1.3rem;
+            margin-right: 8px;
+        }
+        .story h3 {
+            font-size: 1.1rem;
+            margin-bottom: 0.6rem;
+            display: inline;
+        }
+        .story p {
+            color: var(--text-dim);
+            line-height: 1.7;
+            margin-top: 0.6rem;
+        }
+        .story-source {
+            margin-top: 0.8rem;
+        }
+        .story-source a {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.8rem;
+            color: var(--accent);
+            text-decoration: none;
+            word-break: break-all;
+        }
+        .story-source a:hover { text-decoration: underline; }
+        .x-post-link {
+            display: inline-block;
+            margin-top: 2rem;
+            font-family: 'Space Mono', monospace;
+            font-size: 0.85rem;
+            color: var(--text);
+            background: var(--surface);
+            border: 1px solid var(--border);
+            padding: 10px 18px;
+            border-radius: 6px;
+            text-decoration: none;
+            transition: all 0.2s;
+        }
+        .x-post-link:hover {
+            border-color: var(--accent);
+        }
+        footer {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem;
+            border-top: 1px solid var(--border);
+            text-align: center;
+        }
+        footer p {
+            font-size: 0.8rem;
+            color: var(--text-dim);
+            font-family: 'Space Mono', monospace;
+        }
+        footer a { color: var(--text-dim); text-decoration: none; }
+        footer a:hover { color: var(--accent); }
+        @media (max-width: 640px) {
+            h1 { font-size: 1.5rem; }
+            .story { padding: 1rem; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-inner">
+            <a href="../" class="logo">marcopapa<span>.ai</span></a>
+            <a href="../#briefings" class="back-link">← All Briefings</a>
+        </div>
+    </header>
+    <main>
+        <div class="briefing-date">December 14, 2026</div>
+        <h1>🤖 AI Briefing</h1>
+        <div class="briefing-meta">
+            10 stories · By <a href="https://x.com/marcopapa99" target="_blank">@marcopapa99</a> · CS Faculty building with AI daily
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🍎</span> Apple’s AI Distribution Moat Has an Expiration Date</h3>
+            <p>— Distribution buys Apple time, not technical credibility. If the intelligence layer keeps lagging, users will increasingly live inside rival assistants while Apple becomes the hardware shell.</p>
+            <div class="story-source">
+                <a href="https://x.com/omooretweets/status/2132276634963296620" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🧠</span> Qwen4 35B Is Emerging as the Local-Model Sweet Spot</h3>
+            <p>— Early quant testing suggests Qwen4 35B may deliver frontier-adjacent performance without frontier-sized infrastructure. The local AI race is now about usable performance per watt, not parameter-count theater.</p>
+            <div class="story-source">
+                <a href="https://x.com/ivanfioravanti/status/2132071785193689194" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🌊</span> A Coding Agent Built a Real-Time WebGPU Ocean</h3>
+            <p>— A 101-second interactive scene with reefs, a shipwreck and a breaching whale is a better agent benchmark than another synthetic leaderboard. The winning coding agents will be judged by ambitious artifacts people can actually run.</p>
+            <div class="story-source">
+                <a href="https://x.com/ivanfioravanti/status/2132211056885788833" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🎨</span> Google’s Stitch Skills Turn Design Systems into Agent Infrastructure</h3>
+            <p>— Packaging design workflows as reusable skills for Claude Code, Codex and Antigravity is the important move here. Agents get far more useful when expertise ships as composable operating instructions instead of one-off prompts.</p>
+            <div class="story-source">
+                <a href="https://x.com/aiedge_/status/2132173753346031922" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🦉</span> Duolingo Shows What an AI-Era Consumer Subscription Moat Looks Like</h3>
+            <p>— Ranking behind only ChatGPT and Snapchat in paid app subscribers makes Duolingo more than a language app case study. Relentless experimentation and habit design remain a stronger moat than simply adding an AI button.</p>
+            <div class="story-source">
+                <a href="https://x.com/omooretweets/status/2132284903240921270" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">📚</span> Gemini 4 Cuts Notebook Hallucinations by 93%</h3>
+            <p>— Google says Gemini Notebook answers are faster, better cited and preferred nearly nine times out of ten over Gemini 3. Grounded research tools are becoming the first AI products where reliability gains may matter more than raw benchmark wins.</p>
+            <div class="story-source">
+                <a href="https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook" target="_blank">Source: blog.google →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🚦</span> GitHub Copilot Adds Purpose-Built Decision Models</h3>
+            <p>— Fast yes/no, choice and scoring calls with probabilities give agent builders a cheaper primitive for routing and triage. Not every decision needs a chat model burning tokens to write a miniature essay.</p>
+            <div class="story-source">
+                <a href="https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk" target="_blank">Source: blog.github.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🕵️</span> “Neuralese” Is Becoming an AI Oversight Problem</h3>
+            <p>— Machine-native reasoning may be faster, but supervisors cannot govern what they cannot interpret. The industry is heading toward a hard tradeoff between agent efficiency and human-auditable control.</p>
+            <div class="story-source">
+                <a href="https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html" target="_blank">Source: cnbc.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🎓</span> Ivy Tech Bets $25 Million on AI Across the Student Journey</h3>
+            <p>— The interesting part is not another campus chatbot; it is the attempt to integrate AI from enrollment through employment. Higher education’s AI winners will redesign workflows, not bolt assistants onto broken ones.</p>
+            <div class="story-source">
+                <a href="https://www.ccdaily.com/2026/12/ivy-tech-looks-to-reshape-student-success-via-25m-ai-initiative" target="_blank">Source: ccdaily.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">💰</span> Rogo Raises $400 Million at a $3.75 Billion Valuation</h3>
+            <p>— Capital is concentrating around vertical AI products that own valuable professional workflows. In finance, trusted data access and domain-specific execution may prove more defensible than the underlying model.</p>
+            <div class="story-source">
+                <a href="https://www.fintechfutures.com/venture-capital-funding/ai-fintech-rogo-hits-3-75bn-valuation-with-400m-series-e" target="_blank">Source: fintechfutures.com →</a>
+            </div>
+        </div>
+
+
+        <a href="https://x.com/marcopapa99/status/2132398864200262102" target="_blank" class="x-post-link">
+            View original post on X →
+        </a>
+    </main>
+    <footer>
+        <p>© 2026 <a href="../">marcopapa.ai</a></p>
+    </footer>
+</body>
+</html>
