@@ -4,6 +4,12 @@
       "label": "December 2026",
       "briefings": [
         {
+          "date": "December 15, 2026",
+          "file": "2026-12-15.html",
+          "title": "OpenAI\u2019s Skydive Makes Computer Use Feel, Astra Goes Native on Audio and Video, NVIDIA Nemotron Passes 200 Million Downl",
+          "stories": 10
+        },
+        {
           "date": "December 14, 2026",
           "file": "2026-12-14.html",
           "title": "Apple\u2019s AI Distribution Moat Has an Expi, Qwen4 35B Is Emerging as the Local-Model, A Coding Agent Built a Real-Time WebGPU ",
