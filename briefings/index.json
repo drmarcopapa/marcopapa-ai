@@ -4,6 +4,12 @@
       "label": "December 2026",
       "briefings": [
         {
+          "date": "December 16, 2026",
+          "file": "2026-12-16.html",
+          "title": "Anthropic, OpenAI, and Meta Disrupt Russ, Anthropic Scales Research With Massive A, NVIDIA Launches Nemotron 3.5 Decision",
+          "stories": 10
+        },
+        {
           "date": "December 15, 2026",
           "file": "2026-12-15.html",
           "title": "OpenAI\u2019s Skydive Makes Computer Use Feel, Astra Goes Native on Audio and Video, NVIDIA Nemotron Passes 200 Million Downl",
