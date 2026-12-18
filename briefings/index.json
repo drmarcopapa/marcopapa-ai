@@ -4,6 +4,12 @@
       "label": "December 2026",
       "briefings": [
         {
+          "date": "December 18, 2026",
+          "file": "2026-12-18.html",
+          "title": "Claude Turns Biology Into a Testable Dis, NVIDIA Opens the Nemotron 4 Model Family, DeepSeek V4.1 Flash Lands on One DGX Spa",
+          "stories": 10
+        },
+        {
           "date": "December 17, 2026",
           "file": "2026-12-17.html",
           "title": "GPT-6.3 Astra Can Build a Mini Flying Ca, AI Teams Are Deferring Work Until Models, Anthropic Puts AI-Accelerated Science Fr",
