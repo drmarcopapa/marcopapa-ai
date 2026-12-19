@@ -4,6 +4,12 @@
       "label": "December 2026",
       "briefings": [
         {
+          "date": "December 19, 2026",
+          "file": "2026-12-19.html",
+          "title": "Anthropic Makes Model Serving Verifiable, Meta\u2019s 30B Muse Glimmer 1.5 Turns Heads, OpenClaw Adds Smarter Recovery and Steer",
+          "stories": 10
+        },
+        {
           "date": "December 18, 2026",
           "file": "2026-12-18.html",
           "title": "Claude Turns Biology Into a Testable Dis, NVIDIA Opens the Nemotron 4 Model Family, DeepSeek V4.1 Flash Lands on One DGX Spa",

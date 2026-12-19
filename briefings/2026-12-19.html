@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Briefing — December 19, 2026 | marcopapa.ai</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #0a0a0c;
+            --surface: #121216;
+            --border: #2a2a32;
+            --text: #e8e8ec;
+            --text-dim: #8888a0;
+            --accent: #3b82f6;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            min-height: 100vh;
+            line-height: 1.6;
+        }
+        header {
+            border-bottom: 1px solid var(--border);
+            padding: 0 2rem;
+            position: sticky;
+            top: 0;
+            background: rgba(10, 10, 12, 0.92);
+            backdrop-filter: blur(12px);
+            z-index: 100;
+        }
+        .header-inner {
+            max-width: 900px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 64px;
+        }
+        .logo {
+            font-family: 'Space Mono', monospace;
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--text);
+            text-decoration: none;
+        }
+        .logo span { color: var(--accent); }
+        .back-link {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.85rem;
+            color: var(--accent);
+            text-decoration: none;
+        }
+        .back-link:hover { text-decoration: underline; }
+        main {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+        }
+        .briefing-date {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.8rem;
+            color: var(--accent);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 0.8rem;
+        }
+        h1 {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+            letter-spacing: -0.5px;
+        }
+        .briefing-meta {
+            color: var(--text-dim);
+            font-size: 0.9rem;
+            margin-bottom: 2.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid var(--border);
+        }
+        .briefing-meta a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+        .story {
+            margin-bottom: 2rem;
+            padding: 1.5rem;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+        }
+        .story-emoji {
+            font-size: 1.3rem;
+            margin-right: 8px;
+        }
+        .story h3 {
+            font-size: 1.1rem;
+            margin-bottom: 0.6rem;
+            display: inline;
+        }
+        .story p {
+            color: var(--text-dim);
+            line-height: 1.7;
+            margin-top: 0.6rem;
+        }
+        .story-source {
+            margin-top: 0.8rem;
+        }
+        .story-source a {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.8rem;
+            color: var(--accent);
+            text-decoration: none;
+            word-break: break-all;
+        }
+        .story-source a:hover { text-decoration: underline; }
+        .x-post-link {
+            display: inline-block;
+            margin-top: 2rem;
+            font-family: 'Space Mono', monospace;
+            font-size: 0.85rem;
+            color: var(--text);
+            background: var(--surface);
+            border: 1px solid var(--border);
+            padding: 10px 18px;
+            border-radius: 6px;
+            text-decoration: none;
+            transition: all 0.2s;
+        }
+        .x-post-link:hover {
+            border-color: var(--accent);
+        }
+        footer {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem;
+            border-top: 1px solid var(--border);
+            text-align: center;
+        }
+        footer p {
+            font-size: 0.8rem;
+            color: var(--text-dim);
+            font-family: 'Space Mono', monospace;
+        }
+        footer a { color: var(--text-dim); text-decoration: none; }
+        footer a:hover { color: var(--accent); }
+        @media (max-width: 640px) {
+            h1 { font-size: 1.5rem; }
+            .story { padding: 1rem; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-inner">
+            <a href="../" class="logo">marcopapa<span>.ai</span></a>
+            <a href="../#briefings" class="back-link">← All Briefings</a>
+        </div>
+    </header>
+    <main>
+        <div class="briefing-date">December 19, 2026</div>
+        <h1>🤖 AI Briefing</h1>
+        <div class="briefing-meta">
+            10 stories · By <a href="https://x.com/marcopapa99" target="_blank">@marcopapa99</a> · CS Faculty building with AI daily
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🔐</span> Anthropic Makes Model Serving Verifiable</h3>
+            <p>— FlashProve is now up to 30x more efficient and can prove safeguards ran without exposing the model architecture. “Trust us” is slowly becoming cryptographic evidence.</p>
+            <div class="story-source">
+                <a href="https://x.com/AnthropicAI/status/2133985631860846733" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🦙</span> Meta’s 30B Muse Glimmer 1.5 Turns Heads</h3>
+            <p>— Early community testing says this open-weights model punches above its size against larger rivals. The small-model race is now about deployment economics, not benchmark vanity.</p>
+            <div class="story-source">
+                <a href="https://x.com/MiaAI_lab/status/2134046850306957713" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🦞</span> OpenClaw Adds Smarter Recovery and Steerable ACP Agents</h3>
+            <p>— v2026.12.15 can retry after rate limits, switch providers, download local models, and steer coding agents mid-turn. Agent platforms are becoming operating systems, not chat wrappers.</p>
+            <div class="story-source">
+                <a href="https://x.com/openclaw/status/2134094110789435661" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">☁️</span> CoreWeave Lands on ClawHub</h3>
+            <p>— OpenClaw users can now run Kimi, DeepSeek, and Qwen on CoreWeave while Agent Lens tracks tools, tokens, and cost. Observability is becoming the control plane for multi-model agents.</p>
+            <div class="story-source">
+                <a href="https://x.com/openclaw/status/2134035581550362817" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🧰</span> NVIDIA Asks Open-Model Builders to Show Their Work</h3>
+            <p>— The replies are the real signal: open models have moved from leaderboard trophies to working demos and repos. Adoption is won in public, one build at a time.</p>
+            <div class="story-source">
+                <a href="https://x.com/NVIDIAAI/status/2134061664639328312" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">👁️</span> GPT-Live-1.2 Gets Full-Duplex Video</h3>
+            <p>— OpenAI’s realtime model can see, hear, and speak simultaneously, with live video now in ChatGPT and the API. Multimodal agents just crossed from turn-taking assistants into continuous collaborators.</p>
+            <div class="story-source">
+                <a href="https://openai.com/index/introducing-gpt-live-1-2" target="_blank">Source: openai.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🧪</span> OpenAI Finds the Human Oversight Gap</h3>
+            <p>— Codex made 16x more research-design decisions from April to November, while researchers identified important agent actions correctly only 51% of the time. Agent scale is outrunning human comprehension.</p>
+            <div class="story-source">
+                <a href="https://openai.com/index/human-oversight-of-ai-research" target="_blank">Source: openai.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">⚡</span> Google Launches Gemini Helium for High-Volume Agents</h3>
+            <p>— Helium targets parallel subagents and coding with 40% fewer output tokens than Hydrogen and lower latency. Frontier intelligence is being productized as an efficiency curve.</p>
+            <div class="story-source">
+                <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium" target="_blank">Source: blog.google →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🏗️</span> Microsoft Foundry Adds Meta’s Muse Models</h3>
+            <p>— Muse Wonder 1.0, Spark 1.3, and Ember 1.1 enter public preview on Microsoft’s model platform. Distribution is becoming as strategic as model quality.</p>
+            <div class="story-source">
+                <a href="https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/announcing-availability-of-muse-models-from-meta-in-microsoft-foundry/4582214" target="_blank">Source: techcommunity.microsoft.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">📊</span> AI Optimism Meets a Demand for Guardrails</h3>
+            <p>— Pew finds 62% of Americans worry government will regulate AI too little, while users still see productivity benefits. Adoption is rising, but permissionless trust is not.</p>
+            <div class="story-source">
+                <a href="https://www.pewresearch.org/short-reads/2026/12/18/what-we-learned-about-ai-in-2026" target="_blank">Source: pewresearch.org →</a>
+            </div>
+        </div>
+
+
+        <a href="https://x.com/marcopapa99/status/2134208279442342388" target="_blank" class="x-post-link">
+            View original post on X →
+        </a>
+    </main>
+    <footer>
+        <p>© 2026 <a href="../">marcopapa.ai</a></p>
+    </footer>
+</body>
+</html>
