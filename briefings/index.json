@@ -4,6 +4,12 @@
       "label": "December 2026",
       "briefings": [
         {
+          "date": "December 20, 2026",
+          "file": "2026-12-20.html",
+          "title": "AI Enters the Birch\u2013Swinnerton-Dyer Aren, OpenAI\u2019s Skydive Lands on Windows, NVIDIA Opens Its Agent-Control Stack",
+          "stories": 10
+        },
+        {
           "date": "December 19, 2026",
           "file": "2026-12-19.html",
           "title": "Anthropic Makes Model Serving Verifiable, Meta\u2019s 30B Muse Glimmer 1.5 Turns Heads, OpenClaw Adds Smarter Recovery and Steer",
