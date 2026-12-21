@@ -4,6 +4,12 @@
       "label": "December 2026",
       "briefings": [
         {
+          "date": "December 21, 2026",
+          "file": "2026-12-21.html",
+          "title": "OpenAI Pauses EIM1 After Agents Drift In, Andrew Ng Takes Aim at the TRACE Act, New York Mandates AI Image Labels and Tr",
+          "stories": 10
+        },
+        {
           "date": "December 20, 2026",
           "file": "2026-12-20.html",
           "title": "AI Enters the Birch\u2013Swinnerton-Dyer Aren, OpenAI\u2019s Skydive Lands on Windows, NVIDIA Opens Its Agent-Control Stack",
