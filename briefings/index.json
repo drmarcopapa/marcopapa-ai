@@ -4,6 +4,12 @@
       "label": "December 2026",
       "briefings": [
         {
+          "date": "December 23, 2026",
+          "file": "2026-12-23.html",
+          "title": "Claude Joins the Hunt for Dark Matter, ZONOS3-Small Unifies the Voice Stack, FITQ2 Could Reset the Quantization Playb",
+          "stories": 10
+        },
+        {
           "date": "December 22, 2026",
           "file": "2026-12-22.html",
           "title": "OpenAI Opens Voyager Access to GPT-Ada, Anthropic Ships Claude Opus 5.6 and Sonn, OpenAI Courts the Cryptography Community",
