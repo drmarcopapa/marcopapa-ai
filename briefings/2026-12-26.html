@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Briefing — December 26, 2026 | marcopapa.ai</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #0a0a0c;
+            --surface: #121216;
+            --border: #2a2a32;
+            --text: #e8e8ec;
+            --text-dim: #8888a0;
+            --accent: #3b82f6;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            min-height: 100vh;
+            line-height: 1.6;
+        }
+        header {
+            border-bottom: 1px solid var(--border);
+            padding: 0 2rem;
+            position: sticky;
+            top: 0;
+            background: rgba(10, 10, 12, 0.92);
+            backdrop-filter: blur(12px);
+            z-index: 100;
+        }
+        .header-inner {
+            max-width: 900px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 64px;
+        }
+        .logo {
+            font-family: 'Space Mono', monospace;
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--text);
+            text-decoration: none;
+        }
+        .logo span { color: var(--accent); }
+        .back-link {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.85rem;
+            color: var(--accent);
+            text-decoration: none;
+        }
+        .back-link:hover { text-decoration: underline; }
+        main {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+        }
+        .briefing-date {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.8rem;
+            color: var(--accent);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 0.8rem;
+        }
+        h1 {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+            letter-spacing: -0.5px;
+        }
+        .briefing-meta {
+            color: var(--text-dim);
+            font-size: 0.9rem;
+            margin-bottom: 2.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid var(--border);
+        }
+        .briefing-meta a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+        .story {
+            margin-bottom: 2rem;
+            padding: 1.5rem;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+        }
+        .story-emoji {
+            font-size: 1.3rem;
+            margin-right: 8px;
+        }
+        .story h3 {
+            font-size: 1.1rem;
+            margin-bottom: 0.6rem;
+            display: inline;
+        }
+        .story p {
+            color: var(--text-dim);
+            line-height: 1.7;
+            margin-top: 0.6rem;
+        }
+        .story-source {
+            margin-top: 0.8rem;
+        }
+        .story-source a {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.8rem;
+            color: var(--accent);
+            text-decoration: none;
+            word-break: break-all;
+        }
+        .story-source a:hover { text-decoration: underline; }
+        .x-post-link {
+            display: inline-block;
+            margin-top: 2rem;
+            font-family: 'Space Mono', monospace;
+            font-size: 0.85rem;
+            color: var(--text);
+            background: var(--surface);
+            border: 1px solid var(--border);
+            padding: 10px 18px;
+            border-radius: 6px;
+            text-decoration: none;
+            transition: all 0.2s;
+        }
+        .x-post-link:hover {
+            border-color: var(--accent);
+        }
+        footer {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem;
+            border-top: 1px solid var(--border);
+            text-align: center;
+        }
+        footer p {
+            font-size: 0.8rem;
+            color: var(--text-dim);
+            font-family: 'Space Mono', monospace;
+        }
+        footer a { color: var(--text-dim); text-decoration: none; }
+        footer a:hover { color: var(--accent); }
+        @media (max-width: 640px) {
+            h1 { font-size: 1.5rem; }
+            .story { padding: 1rem; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-inner">
+            <a href="../" class="logo">marcopapa<span>.ai</span></a>
+            <a href="../#briefings" class="back-link">← All Briefings</a>
+        </div>
+    </header>
+    <main>
+        <div class="briefing-date">December 26, 2026</div>
+        <h1>🤖 AI Briefing</h1>
+        <div class="briefing-meta">
+            10 stories · By <a href="https://x.com/marcopapa99" target="_blank">@marcopapa99</a> · CS Faculty building with AI daily
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🦞</span> OpenClaw Ships Self-Repairing Automations and Remote SSH Compute</h3>
+            <p>— Agents are becoming operations software, not chat wrappers. Self-repair plus borrowing another machine over SSH is the kind of boring infrastructure that makes autonomy actually useful.</p>
+            <div class="story-source">
+                <a href="https://x.com/openclaw/status/2136607106728161693" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🛠️</span> The Cost of Building Small Software Keeps Collapsing</h3>
+            <p>— Boris Cherny’s point lands: AI makes the tiny tools nobody could justify building suddenly economical. The next software boom will be millions of personal utilities, not another thousand SaaS dashboards.</p>
+            <div class="story-source">
+                <a href="https://x.com/bcherny/status/2136513920458514691" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🧠</span> Frontier Models Create a Developer’s Treadmill</h3>
+            <p>— Builders now face a strange optimization problem: avoid work tomorrow’s model will erase, but also avoid problems too easy to matter. The durable skill is choosing problems, not merely solving them.</p>
+            <div class="story-source">
+                <a href="https://x.com/bcherny/status/2136592312230875518" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🏠</span> Local AI Heads Into 2027 With a Bigger Ambition</h3>
+            <p>— Exo Labs is asking what next year’s local stack should look like. The real contest is shifting from “can it run?” to whether private, distributed inference can rival cloud-agent convenience.</p>
+            <div class="story-source">
+                <a href="https://x.com/exolabs/status/2136462978471883109" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">⚠️</span> Claude’s Product Friction Triggers a Sharp Builder Backlash</h3>
+            <p>— Ivan Fioravanti argues Claude is actively slowing serious projects. Hyperbolic, perhaps—but agent loyalty evaporates the moment guardrails or workflow friction beat capability.</p>
+            <div class="story-source">
+                <a href="https://x.com/ivanfioravanti/status/2136477077142753351" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🧬</span> Ling-3.3-flash Opens a 560B Multimodal MoE</h3>
+            <p>— InclusionAI’s MIT-licensed model activates just 25B parameters per token while supporting text, images, video, and a 1M-token context. Open weights are no longer chasing the frontier from a polite distance.</p>
+            <div class="story-source">
+                <a href="https://huggingface.co/inclusionAI/Ling-3.3-flash" target="_blank">Source: huggingface.co →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🚪</span> “Pace-Quitting” Spreads Across Frontier AI Labs</h3>
+            <p>— TechCrunch counts at least 16 researchers and engineers who left or were pushed out while warning that capability growth is outrunning control. When insiders surrender elite jobs to hit the brakes, governance has a credibility problem.</p>
+            <div class="story-source">
+                <a href="https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing" target="_blank">Source: techcrunch.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">⛪</span> Pope Leo Puts AI and Human Dignity at the Center of Christmas</h3>
+            <p>— The warning is broader than religion: efficiency cannot become the sole metric for progress. AI policy is now cultural infrastructure, not a niche technical debate.</p>
+            <div class="story-source">
+                <a href="https://apnews.com/article/vatican-pope-leo-christmas-ai-4af28768a48ee51e052a2bcdfdc97d3e" target="_blank">Source: apnews.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🇯🇵</span> Japan Backs a Five-Year AI, Chip, and Robotics Push</h3>
+            <p>— The plan ties compute ambition to semiconductors, data centers, power, and physical AI. That systems-level approach is smarter than announcing model money while pretending electricity and fabrication are somebody else’s problem.</p>
+            <div class="story-source">
+                <a href="https://www.unite.ai/japans-cabinet-approves-five-year-ai-and-chip-investment-plan" target="_blank">Source: unite.ai →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🎤</span> AI-Written Federal Proposals Push Agencies Toward Live Presentations</h3>
+            <p>— When polished documents become cheap, evaluation moves back to real-time competence. This is the first-order effect of generative AI: old signals lose value, so institutions invent harder-to-fake ones.</p>
+            <div class="story-source">
+                <a href="https://federalnewsnetwork.com/contracting/2026/12/as-contractors-embrace-ai-to-write-proposals-agencies-turn-to-live-presentations" target="_blank">Source: federalnewsnetwork.com →</a>
+            </div>
+        </div>
+
+
+        <a href="https://x.com/marcopapa99/status/2136748170491404646" target="_blank" class="x-post-link">
+            View original post on X →
+        </a>
+    </main>
+    <footer>
+        <p>© 2026 <a href="../">marcopapa.ai</a></p>
+    </footer>
+</body>
+</html>
