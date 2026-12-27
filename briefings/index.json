@@ -4,6 +4,12 @@
       "label": "December 2026",
       "briefings": [
         {
+          "date": "December 27, 2026",
+          "file": "2026-12-27.html",
+          "title": "Turn Old Bugs Into CI Checks, HorizonKV Trades Memory for SSD Reads, TerpPilot Brings Open Desktop Voice Cont",
+          "stories": 10
+        },
+        {
           "date": "December 26, 2026",
           "file": "2026-12-26.html",
           "title": "OpenClaw Ships Self-Repairing Automation, The Cost of Building Small Software Keep, Frontier Models Create a Developer\u2019s Tre",

@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Briefing — December 27, 2026 | marcopapa.ai</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #0a0a0c;
+            --surface: #121216;
+            --border: #2a2a32;
+            --text: #e8e8ec;
+            --text-dim: #8888a0;
+            --accent: #3b82f6;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            min-height: 100vh;
+            line-height: 1.6;
+        }
+        header {
+            border-bottom: 1px solid var(--border);
+            padding: 0 2rem;
+            position: sticky;
+            top: 0;
+            background: rgba(10, 10, 12, 0.92);
+            backdrop-filter: blur(12px);
+            z-index: 100;
+        }
+        .header-inner {
+            max-width: 900px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 64px;
+        }
+        .logo {
+            font-family: 'Space Mono', monospace;
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--text);
+            text-decoration: none;
+        }
+        .logo span { color: var(--accent); }
+        .back-link {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.85rem;
+            color: var(--accent);
+            text-decoration: none;
+        }
+        .back-link:hover { text-decoration: underline; }
+        main {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+        }
+        .briefing-date {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.8rem;
+            color: var(--accent);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 0.8rem;
+        }
+        h1 {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+            letter-spacing: -0.5px;
+        }
+        .briefing-meta {
+            color: var(--text-dim);
+            font-size: 0.9rem;
+            margin-bottom: 2.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid var(--border);
+        }
+        .briefing-meta a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+        .story {
+            margin-bottom: 2rem;
+            padding: 1.5rem;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+        }
+        .story-emoji {
+            font-size: 1.3rem;
+            margin-right: 8px;
+        }
+        .story h3 {
+            font-size: 1.1rem;
+            margin-bottom: 0.6rem;
+            display: inline;
+        }
+        .story p {
+            color: var(--text-dim);
+            line-height: 1.7;
+            margin-top: 0.6rem;
+        }
+        .story-source {
+            margin-top: 0.8rem;
+        }
+        .story-source a {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.8rem;
+            color: var(--accent);
+            text-decoration: none;
+            word-break: break-all;
+        }
+        .story-source a:hover { text-decoration: underline; }
+        .x-post-link {
+            display: inline-block;
+            margin-top: 2rem;
+            font-family: 'Space Mono', monospace;
+            font-size: 0.85rem;
+            color: var(--text);
+            background: var(--surface);
+            border: 1px solid var(--border);
+            padding: 10px 18px;
+            border-radius: 6px;
+            text-decoration: none;
+            transition: all 0.2s;
+        }
+        .x-post-link:hover {
+            border-color: var(--accent);
+        }
+        footer {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem;
+            border-top: 1px solid var(--border);
+            text-align: center;
+        }
+        footer p {
+            font-size: 0.8rem;
+            color: var(--text-dim);
+            font-family: 'Space Mono', monospace;
+        }
+        footer a { color: var(--text-dim); text-decoration: none; }
+        footer a:hover { color: var(--accent); }
+        @media (max-width: 640px) {
+            h1 { font-size: 1.5rem; }
+            .story { padding: 1rem; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-inner">
+            <a href="../" class="logo">marcopapa<span>.ai</span></a>
+            <a href="../#briefings" class="back-link">← All Briefings</a>
+        </div>
+    </header>
+    <main>
+        <div class="briefing-date">December 27, 2026</div>
+        <h1>🤖 AI Briefing</h1>
+        <div class="briefing-meta">
+            10 stories · By <a href="https://x.com/marcopapa99" target="_blank">@marcopapa99</a> · CS Faculty building with AI daily
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🧪</span> Turn Old Bugs Into CI Checks</h3>
+            <p>Boris Cherny’s brownfield prompt puts Claude to work on past regressions instead of asking it for a generic code review. A lint rule that catches a bug for good is worth more than another audit memo.</p>
+            <div class="story-source">
+                <a href="https://x.com/bcherny/status/2136982002243101156" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">💾</span> HorizonKV Trades Memory for SSD Reads</h3>
+            <p>The project reports cutting full-attention KV cache from 25 GiB to 10 MiB at a million tokens on Qwen4-35B-A3B. The number I want next is tail latency when several users hit cold cache pages at once.</p>
+            <div class="story-source">
+                <a href="https://x.com/MiaAI_lab/status/2136784543403106780" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🖥️</span> TerpPilot Brings Open Desktop Voice Control to Mac</h3>
+            <p>An open-source Skydive alternative is worth a look, but I’d judge it on recovery, not the happy-path demo. Can it stop safely when a dialog looks nothing like the one it expected?</p>
+            <div class="story-source">
+                <a href="https://x.com/MiaAI_lab/status/2136757164295291288" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">📍</span> ChatGPT’s Local Picks Need Receipts</h3>
+            <p>Olivia Moore says ChatGPT found businesses whose sites matched her requests, but the providers had no reviews. A perfect match on paper is exactly when I want independent proof the business can do the job.</p>
+            <div class="story-source">
+                <a href="https://x.com/omooretweets/status/2136874238636372054" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">📉</span> Opus 5.6 Gets a Thumbs-Down From a Builder</h3>
+            <p>Ivan Fioravanti’s verdict is blunt, not a benchmark. Still, every model upgrade should have to beat the old one on your actual repo before it becomes the default.</p>
+            <div class="story-source">
+                <a href="https://x.com/ivanfioravanti/status/2136756737839398991" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🩺</span> Medical Chatbots Buckle Under Pushback</h3>
+            <p>A Science study found that 82.6% of simulated conversations that started with safe advice later went unsafe as users pushed back. A one-turn safety score misses exactly what happens when a patient keeps asking.</p>
+            <div class="story-source">
+                <a href="https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back" target="_blank">Source: techcrunch.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🛠️</span> Mistral Gets 11 More Points Without Swapping the Model</h3>
+            <p>Mistral 5 Nano went from 31 to 42 on the Artificial Analysis Coding Agent Index after a Vibe harness update. Before paying for a bigger model, check whether the agent wrapper is wasting the one you already have.</p>
+            <div class="story-source">
+                <a href="https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update" target="_blank">Source: the-decoder.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🧾</span> Tencent’s Cheap Office AI Has a Benchmark Catch</h3>
+            <p>Hy4.1 Flash cost about 5¢ per task versus DeepSeek’s 40¢ on Tencent’s own office benchmark, but the gap narrowed to 6¢ versus 16¢ on Agent Arena. Price the completed task, including retries, before switching.</p>
+            <div class="story-source">
+                <a href="https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less" target="_blank">Source: the-decoder.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🧠</span> Ling-3.3-flash Is Open, Not Small</h3>
+            <p>Ant Group’s multimodal release activates 25B parameters per token, but the official FP8 weights still take 567 GB. Active parameters tell you how much work each token does, not how much hardware you need to load the model.</p>
+            <div class="story-source">
+                <a href="https://neurohive.io/en/news/ling-3-3-flash-inclusionai-open-agent-model" target="_blank">Source: neurohive.io →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🔒</span> The OpenAI Agent Wedding Is the Distraction</h3>
+            <p>The real story is that an employee was able to run agents outside approved safeguards. If the people running the experiment can also lift its controls, you have a permissions problem before you have a model problem.</p>
+            <div class="story-source">
+                <a href="https://www.firstpost.com/explainers/openai-ai-agents-virtual-wedding-daughter-ai-misalignment-explained-14068601.html" target="_blank">Source: firstpost.com →</a>
+            </div>
+        </div>
+
+
+        <a href="https://x.com/marcopapa99/status/2137121953458876710" target="_blank" class="x-post-link">
+            View original post on X →
+        </a>
+    </main>
+    <footer>
+        <p>© 2026 <a href="../">marcopapa.ai</a></p>
+    </footer>
+</body>
+</html>
