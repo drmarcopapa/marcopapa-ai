@@ -4,6 +4,12 @@
       "label": "December 2026",
       "briefings": [
         {
+          "date": "December 28, 2026",
+          "file": "2026-12-28.html",
+          "title": "OpenClaw Points to Gemini Ultra\u2019s Token , Astra Persistent Mode Gets a 34-Hour Run, A Builder Swaps DeepSeek for NemoChonk",
+          "stories": 10
+        },
+        {
           "date": "December 27, 2026",
           "file": "2026-12-27.html",
           "title": "Turn Old Bugs Into CI Checks, HorizonKV Trades Memory for SSD Reads, TerpPilot Brings Open Desktop Voice Cont",

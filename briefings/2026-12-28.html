@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Briefing — December 28, 2026 | marcopapa.ai</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #0a0a0c;
+            --surface: #121216;
+            --border: #2a2a32;
+            --text: #e8e8ec;
+            --text-dim: #8888a0;
+            --accent: #3b82f6;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            min-height: 100vh;
+            line-height: 1.6;
+        }
+        header {
+            border-bottom: 1px solid var(--border);
+            padding: 0 2rem;
+            position: sticky;
+            top: 0;
+            background: rgba(10, 10, 12, 0.92);
+            backdrop-filter: blur(12px);
+            z-index: 100;
+        }
+        .header-inner {
+            max-width: 900px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 64px;
+        }
+        .logo {
+            font-family: 'Space Mono', monospace;
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--text);
+            text-decoration: none;
+        }
+        .logo span { color: var(--accent); }
+        .back-link {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.85rem;
+            color: var(--accent);
+            text-decoration: none;
+        }
+        .back-link:hover { text-decoration: underline; }
+        main {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+        }
+        .briefing-date {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.8rem;
+            color: var(--accent);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 0.8rem;
+        }
+        h1 {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+            letter-spacing: -0.5px;
+        }
+        .briefing-meta {
+            color: var(--text-dim);
+            font-size: 0.9rem;
+            margin-bottom: 2.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid var(--border);
+        }
+        .briefing-meta a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+        .story {
+            margin-bottom: 2rem;
+            padding: 1.5rem;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+        }
+        .story-emoji {
+            font-size: 1.3rem;
+            margin-right: 8px;
+        }
+        .story h3 {
+            font-size: 1.1rem;
+            margin-bottom: 0.6rem;
+            display: inline;
+        }
+        .story p {
+            color: var(--text-dim);
+            line-height: 1.7;
+            margin-top: 0.6rem;
+        }
+        .story-source {
+            margin-top: 0.8rem;
+        }
+        .story-source a {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.8rem;
+            color: var(--accent);
+            text-decoration: none;
+            word-break: break-all;
+        }
+        .story-source a:hover { text-decoration: underline; }
+        .x-post-link {
+            display: inline-block;
+            margin-top: 2rem;
+            font-family: 'Space Mono', monospace;
+            font-size: 0.85rem;
+            color: var(--text);
+            background: var(--surface);
+            border: 1px solid var(--border);
+            padding: 10px 18px;
+            border-radius: 6px;
+            text-decoration: none;
+            transition: all 0.2s;
+        }
+        .x-post-link:hover {
+            border-color: var(--accent);
+        }
+        footer {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem;
+            border-top: 1px solid var(--border);
+            text-align: center;
+        }
+        footer p {
+            font-size: 0.8rem;
+            color: var(--text-dim);
+            font-family: 'Space Mono', monospace;
+        }
+        footer a { color: var(--text-dim); text-decoration: none; }
+        footer a:hover { color: var(--accent); }
+        @media (max-width: 640px) {
+            h1 { font-size: 1.5rem; }
+            .story { padding: 1rem; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-inner">
+            <a href="../" class="logo">marcopapa<span>.ai</span></a>
+            <a href="../#briefings" class="back-link">← All Briefings</a>
+        </div>
+    </header>
+    <main>
+        <div class="briefing-date">December 28, 2026</div>
+        <h1>🤖 AI Briefing</h1>
+        <div class="briefing-meta">
+            10 stories · By <a href="https://x.com/marcopapa99" target="_blank">@marcopapa99</a> · CS Faculty building with AI daily
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🧩</span> OpenClaw Points to Gemini Ultra’s Token Allowance</h3>
+            <p>OpenClaw highlighted using Gemini Ultra’s subscription allowance to power agents. The number I’d watch is how much useful work you get before throttling, not the headline quota.</p>
+            <div class="story-source">
+                <a href="https://x.com/openclaw/status/2137307588836679767" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">⏱️</span> Astra Persistent Mode Gets a 34-Hour Run</h3>
+            <p>One builder says GPT-6.3 Astra kept going for more than 34 hours. Show me what survived a restart and what passed verification; uptime alone isn’t a result.</p>
+            <div class="story-source">
+                <a href="https://x.com/MiaAI_lab/status/2137144368872214774" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🔄</span> A Builder Swaps DeepSeek for NemoChonk</h3>
+            <p>Mia says NemoChonk is replacing DeepSeek in her workflow. That’s a useful signal, not a benchmark: try the swap on your own workload before you promote it.</p>
+            <div class="story-source">
+                <a href="https://x.com/MiaAI_lab/status/2137138929623044282" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🚦</span> Anthropic’s Enforcement Draws Pushback</h3>
+            <p>Developer Ivan Fioravanti took aim at Anthropic’s enforcement. If an account can become a production dependency, clear warnings and a real appeal path belong in the product.</p>
+            <div class="story-source">
+                <a href="https://x.com/ivanfioravanti/status/2137163334906462267" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🎬</span> Grok Bot Gets a Hands-On Walkthrough</h3>
+            <p>AI Edge shared a walkthrough from Grok Bot team member Matt Palmer. Try the transcript workflow on a video you know well and see what it misses before trusting it on one you don’t.</p>
+            <div class="story-source">
+                <a href="https://x.com/aiedge_/status/2137407443101466645" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">💾</span> SK hynix Starts Mass-Producing HBM4E</h3>
+            <p>The eight-layer chip packs 32 GB, and SK hynix claims 20% better energy efficiency than HBM4. Shipping memory matters more to accelerator availability than winning a spec-sheet contest.</p>
+            <div class="story-source">
+                <a href="https://siliconangle.com/2026/12/27/sk-hynixs-next-gen-eight-layer-hbm4e-memory-chip-enters-mass-production" target="_blank">Source: siliconangle.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🤖</span> LG Backs Edge-AI Chipmaker SiMa.ai</h3>
+            <p>LG’s venture arm joined SiMa.ai’s ＄150 million round, but its own stake wasn’t disclosed. On a robot, a chip that can keep inference local within a tight power budget beats a cloud demo.</p>
+            <div class="story-source">
+                <a href="https://www.upi.com/Top_News/World-News/2026/12/27/lg-sima-ai-robotics/9321798413386" target="_blank">Source: upi.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">💸</span> Kimi Flash Makes the Case for Pricing by Task</h3>
+            <p>OrcaRouter’s review puts Kimi K3.2 Flash at ＄1.64 per benchmark task versus ＄1.17 for DeepSeek Flash at the same listed token rates. Cheap tokens aren’t cheap work if the model uses more of them.</p>
+            <div class="story-source">
+                <a href="https://www.orcarouter.ai/blog/kimi-k3-2-flash-review" target="_blank">Source: orcarouter.ai →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🔐</span> DeepMind Adds Cryptography Safeguards to Gemini</h3>
+            <p>The rollout starts with Carbon and Neon. The test is whether Gemini can block misuse without getting in the way of teams migrating to post-quantum cryptography.</p>
+            <div class="story-source">
+                <a href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini?_=1798387379" target="_blank">Source: deepmind.google →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">⚡</span> Ant Group Targets Long-Context Latency</h3>
+            <p>Futurum reports up to 2.75× higher long-context throughput for Ling-3.3-flash. I’d benchmark it on tool-heavy sessions: fast answers on short prompts tell you little about a long-running agent.</p>
+            <div class="story-source">
+                <a href="https://futurumgroup.com/insights/ant-groups-ling-33-flash-open-source-agentic-ai-closes-the-gap" target="_blank">Source: futurumgroup.com →</a>
+            </div>
+        </div>
+
+
+        <a href="https://x.com/marcopapa99/status/2137481959186342143" target="_blank" class="x-post-link">
+            View original post on X →
+        </a>
+    </main>
+    <footer>
+        <p>© 2026 <a href="../">marcopapa.ai</a></p>
+    </footer>
+</body>
+</html>
