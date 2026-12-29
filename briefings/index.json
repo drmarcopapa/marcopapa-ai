@@ -4,6 +4,12 @@
       "label": "December 2026",
       "briefings": [
         {
+          "date": "December 29, 2026",
+          "file": "2026-12-29.html",
+          "title": "The 2-Trillion-Parameter Nemotron Rumor, Mistral 5 Nano and Flash Draw Early Prai, Grok 4.8 Faces the Repo Test",
+          "stories": 10
+        },
+        {
           "date": "December 28, 2026",
           "file": "2026-12-28.html",
           "title": "OpenClaw Points to Gemini Ultra\u2019s Token , Astra Persistent Mode Gets a 34-Hour Run, A Builder Swaps DeepSeek for NemoChonk",
