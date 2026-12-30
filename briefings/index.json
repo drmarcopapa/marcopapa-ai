@@ -4,6 +4,12 @@
       "label": "December 2026",
       "briefings": [
         {
+          "date": "December 30, 2026",
+          "file": "2026-12-30.html",
+          "title": "NVIDIA makes the case for an independent, DeepSeek V4.1 Flash runs across four DGX, The hidden SSD cost of local LLM evals",
+          "stories": 10
+        },
+        {
           "date": "December 29, 2026",
           "file": "2026-12-29.html",
           "title": "The 2-Trillion-Parameter Nemotron Rumor, Mistral 5 Nano and Flash Draw Early Prai, Grok 4.8 Faces the Repo Test",
