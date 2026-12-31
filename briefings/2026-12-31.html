@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Briefing — December 31, 2026 | marcopapa.ai</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #0a0a0c;
+            --surface: #121216;
+            --border: #2a2a32;
+            --text: #e8e8ec;
+            --text-dim: #8888a0;
+            --accent: #3b82f6;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            min-height: 100vh;
+            line-height: 1.6;
+        }
+        header {
+            border-bottom: 1px solid var(--border);
+            padding: 0 2rem;
+            position: sticky;
+            top: 0;
+            background: rgba(10, 10, 12, 0.92);
+            backdrop-filter: blur(12px);
+            z-index: 100;
+        }
+        .header-inner {
+            max-width: 900px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 64px;
+        }
+        .logo {
+            font-family: 'Space Mono', monospace;
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--text);
+            text-decoration: none;
+        }
+        .logo span { color: var(--accent); }
+        .back-link {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.85rem;
+            color: var(--accent);
+            text-decoration: none;
+        }
+        .back-link:hover { text-decoration: underline; }
+        main {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+        }
+        .briefing-date {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.8rem;
+            color: var(--accent);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 0.8rem;
+        }
+        h1 {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+            letter-spacing: -0.5px;
+        }
+        .briefing-meta {
+            color: var(--text-dim);
+            font-size: 0.9rem;
+            margin-bottom: 2.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid var(--border);
+        }
+        .briefing-meta a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+        .story {
+            margin-bottom: 2rem;
+            padding: 1.5rem;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+        }
+        .story-emoji {
+            font-size: 1.3rem;
+            margin-right: 8px;
+        }
+        .story h3 {
+            font-size: 1.1rem;
+            margin-bottom: 0.6rem;
+            display: inline;
+        }
+        .story p {
+            color: var(--text-dim);
+            line-height: 1.7;
+            margin-top: 0.6rem;
+        }
+        .story-source {
+            margin-top: 0.8rem;
+        }
+        .story-source a {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.8rem;
+            color: var(--accent);
+            text-decoration: none;
+            word-break: break-all;
+        }
+        .story-source a:hover { text-decoration: underline; }
+        .x-post-link {
+            display: inline-block;
+            margin-top: 2rem;
+            font-family: 'Space Mono', monospace;
+            font-size: 0.85rem;
+            color: var(--text);
+            background: var(--surface);
+            border: 1px solid var(--border);
+            padding: 10px 18px;
+            border-radius: 6px;
+            text-decoration: none;
+            transition: all 0.2s;
+        }
+        .x-post-link:hover {
+            border-color: var(--accent);
+        }
+        footer {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem;
+            border-top: 1px solid var(--border);
+            text-align: center;
+        }
+        footer p {
+            font-size: 0.8rem;
+            color: var(--text-dim);
+            font-family: 'Space Mono', monospace;
+        }
+        footer a { color: var(--text-dim); text-decoration: none; }
+        footer a:hover { color: var(--accent); }
+        @media (max-width: 640px) {
+            h1 { font-size: 1.5rem; }
+            .story { padding: 1rem; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-inner">
+            <a href="../" class="logo">marcopapa<span>.ai</span></a>
+            <a href="../#briefings" class="back-link">← All Briefings</a>
+        </div>
+    </header>
+    <main>
+        <div class="briefing-date">December 31, 2026</div>
+        <h1>🤖 AI Briefing</h1>
+        <div class="briefing-meta">
+            10 stories · By <a href="https://x.com/marcopapa99" target="_blank">@marcopapa99</a> · CS Faculty building with AI daily
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🧱</span> NVIDIA turns one video into an editable Blender scene</h3>
+            <p>SceneAnything outputs separate, labeled meshes you can move or relight. That's the difference between a reconstruction you can admire and an asset you can actually put into production.</p>
+            <div class="story-source">
+                <a href="https://x.com/NVIDIAAI/status/2138315060007030864" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">💾</span> Kimi K3.2 Flash sparks a 335B local-running debate</h3>
+            <p>A developer is betting the rumored 335B model can run on a DGX Spark or RTX PRO 6000 setup. Wait for the weights: the numbers that matter are memory at a usable context length and tokens per second.</p>
+            <div class="story-source">
+                <a href="https://x.com/MiaAI_lab/status/2138374249517834434" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🔎</span> OpenClaw puts cross-platform search on the ClawCast</h3>
+            <p>Treg's creator joined OpenClaw to talk about finding posts across X, LinkedIn and Reddit. The test isn't whether an agent returns ten links; it's whether it can find the original post and tell you which platform it couldn't search.</p>
+            <div class="story-source">
+                <a href="https://x.com/openclaw/status/2138311654697763160" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🛠️</span> Disposable software doesn't need an audience</h3>
+            <p>Investor Olivia Moore argues that easier app creation will produce a long tail of barely used apps. That's a win when the app replaces one ugly spreadsheet for one team; the mistake is giving every throwaway script permanent access to production data.</p>
+            <div class="story-source">
+                <a href="https://x.com/omooretweets/status/2138382348089713057" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">📦</span> NVIDIA says it shared 650+ repos in 2026</h3>
+            <p>Agents, speech, robotics and weather all made the list. Forget the repo count: the release worth bookmarking is the one you can still reproduce on a clean machine six months later.</p>
+            <div class="story-source">
+                <a href="https://x.com/NVIDIAAI/status/2138365295844896927" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🧰</span> Tencent previews persistent sandboxes for agents</h3>
+            <p>Cube Sandbox 1.0 promises workspaces that can pause, resume and branch from snapshots. The useful benchmark isn't just cold-start speed; it's whether a coding job can survive a dead host without reinstalling everything.</p>
+            <div class="story-source">
+                <a href="https://www.morningstar.com/news/pr-newswire/20261231cn27327/tencent-cloud-previews-cube-sandbox-10-an-open-source-sandbox-platform-for-ai-agents-at-scale" target="_blank">Source: morningstar.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🔐</span> Alphabet calls the Gemini code theft material</h3>
+            <p>Alphabet says code from two Gemini models was stolen, but hasn't explained the business impact. A service can stay up and still take a serious hit; uptime doesn't tell you what intellectual property walked out the door.</p>
+            <div class="story-source">
+                <a href="https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html" target="_blank">Source: cnbc.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🖥️</span> Anthropic removes a Claude Desktop fraud test</h3>
+            <p>Anthropic says it disabled Umber Finch, shipped an update to remove it, and will delete the data it collected. A fraud check on a desktop app needs a clear collection boundary before it ships, not after users reverse-engineer it.</p>
+            <div class="story-source">
+                <a href="https://mobilesyrup.com/2026/12/30/anthropic-removes-claude-umber-finch-tool-scanned-desktops" target="_blank">Source: mobilesyrup.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🌍</span> ByteDance gives its world model explicit controls</h3>
+            <p>SeedWorld's invite-only preview separates camera, object motion and event controls. For robotics, the useful test is whether a policy trained across those controlled variations succeeds on unfamiliar hardware and scenes.</p>
+            <div class="story-source">
+                <a href="https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds" target="_blank">Source: the-decoder.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🎨</span> Qwen-Image-3.5 takes aim at edit drift</h3>
+            <p>Alibaba says the model preserves details across more than 100 successive edits. I want to see a product label stay pixel-identical while the lighting, background and framing change around it.</p>
+            <div class="story-source">
+                <a href="https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits" target="_blank">Source: the-decoder.com →</a>
+            </div>
+        </div>
+
+
+        <a href="https://x.com/marcopapa99/status/2138579106669428970" target="_blank" class="x-post-link">
+            View original post on X →
+        </a>
+    </main>
+    <footer>
+        <p>© 2026 <a href="../">marcopapa.ai</a></p>
+    </footer>
+</body>
+</html>

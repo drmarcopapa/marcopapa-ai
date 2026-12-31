@@ -4,6 +4,12 @@
       "label": "December 2026",
       "briefings": [
         {
+          "date": "December 31, 2026",
+          "file": "2026-12-31.html",
+          "title": "NVIDIA turns one video into an editable , Kimi K3.2 Flash sparks a 335B local-runn, OpenClaw puts cross-platform search on t",
+          "stories": 10
+        },
+        {
           "date": "December 30, 2026",
           "file": "2026-12-30.html",
           "title": "NVIDIA makes the case for an independent, DeepSeek V4.1 Flash runs across four DGX, The hidden SSD cost of local LLM evals",
