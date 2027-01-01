@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Briefing — January 1, 2027 | marcopapa.ai</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #0a0a0c;
+            --surface: #121216;
+            --border: #2a2a32;
+            --text: #e8e8ec;
+            --text-dim: #8888a0;
+            --accent: #3b82f6;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            min-height: 100vh;
+            line-height: 1.6;
+        }
+        header {
+            border-bottom: 1px solid var(--border);
+            padding: 0 2rem;
+            position: sticky;
+            top: 0;
+            background: rgba(10, 10, 12, 0.92);
+            backdrop-filter: blur(12px);
+            z-index: 100;
+        }
+        .header-inner {
+            max-width: 900px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 64px;
+        }
+        .logo {
+            font-family: 'Space Mono', monospace;
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--text);
+            text-decoration: none;
+        }
+        .logo span { color: var(--accent); }
+        .back-link {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.85rem;
+            color: var(--accent);
+            text-decoration: none;
+        }
+        .back-link:hover { text-decoration: underline; }
+        main {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+        }
+        .briefing-date {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.8rem;
+            color: var(--accent);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 0.8rem;
+        }
+        h1 {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+            letter-spacing: -0.5px;
+        }
+        .briefing-meta {
+            color: var(--text-dim);
+            font-size: 0.9rem;
+            margin-bottom: 2.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid var(--border);
+        }
+        .briefing-meta a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+        .story {
+            margin-bottom: 2rem;
+            padding: 1.5rem;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+        }
+        .story-emoji {
+            font-size: 1.3rem;
+            margin-right: 8px;
+        }
+        .story h3 {
+            font-size: 1.1rem;
+            margin-bottom: 0.6rem;
+            display: inline;
+        }
+        .story p {
+            color: var(--text-dim);
+            line-height: 1.7;
+            margin-top: 0.6rem;
+        }
+        .story-source {
+            margin-top: 0.8rem;
+        }
+        .story-source a {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.8rem;
+            color: var(--accent);
+            text-decoration: none;
+            word-break: break-all;
+        }
+        .story-source a:hover { text-decoration: underline; }
+        .x-post-link {
+            display: inline-block;
+            margin-top: 2rem;
+            font-family: 'Space Mono', monospace;
+            font-size: 0.85rem;
+            color: var(--text);
+            background: var(--surface);
+            border: 1px solid var(--border);
+            padding: 10px 18px;
+            border-radius: 6px;
+            text-decoration: none;
+            transition: all 0.2s;
+        }
+        .x-post-link:hover {
+            border-color: var(--accent);
+        }
+        footer {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem;
+            border-top: 1px solid var(--border);
+            text-align: center;
+        }
+        footer p {
+            font-size: 0.8rem;
+            color: var(--text-dim);
+            font-family: 'Space Mono', monospace;
+        }
+        footer a { color: var(--text-dim); text-decoration: none; }
+        footer a:hover { color: var(--accent); }
+        @media (max-width: 640px) {
+            h1 { font-size: 1.5rem; }
+            .story { padding: 1rem; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-inner">
+            <a href="../" class="logo">marcopapa<span>.ai</span></a>
+            <a href="../#briefings" class="back-link">← All Briefings</a>
+        </div>
+    </header>
+    <main>
+        <div class="briefing-date">January 1, 2027</div>
+        <h1>🤖 AI Briefing</h1>
+        <div class="briefing-meta">
+            10 stories · By <a href="https://x.com/marcopapa99" target="_blank">@marcopapa99</a> · CS Faculty building with AI daily
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🔒</span> Anthropic discloses two Claude privacy incidents</h3>
+            <p>Anthropic says it removed a fraud-prevention test and separately disclosed that chat titles and location data were mistakenly shared with its fraud vendor. If a fraud check needs that much customer context, the data boundary is wrong.</p>
+            <div class="story-source">
+                <a href="https://x.com/AnthropicAI/status/2138823726552809906" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🌊</span> River-1-Base makes a big open-weight bet</h3>
+            <p>River says its 2.66T-parameter model activates 52.8B parameters at a time. Sparsity cuts compute per token; it doesn’t make trillions of weights cheap to host.</p>
+            <div class="story-source">
+                <a href="https://x.com/NVIDIAAI/status/2138703305237041183" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🧪</span> Musk pitches Grok 5 as an AI research tool</h3>
+            <p>Musk claims the top Frontier RSI score for Grok 5. Before switching models, give it a stalled experiment and see whether it produces a reproducible result.</p>
+            <div class="story-source">
+                <a href="https://x.com/MiaAI_lab/status/2138753955475669481" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🦞</span> OpenClaw gives agent memory version history</h3>
+            <p>Chat-based plugin installs are convenient, but versioned memory is the feature I’d take first. When an agent starts acting on a bad assumption, I want to see what changed.</p>
+            <div class="story-source">
+                <a href="https://x.com/openclaw/status/2138743129520116167" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">⚙️</span> The case for model-specific inference engines</h3>
+            <p>Developer Mia argues that inference engines tuned to individual models can beat general-purpose runtimes. Show me cost per token at the same quality and concurrency; a one-user demo won’t settle it.</p>
+            <div class="story-source">
+                <a href="https://x.com/MiaAI_lab/status/2138584141163585685" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">✈️</span> FAA gets a warrant in its air-traffic AI supplier</h3>
+            <p>The FAA can take an equity stake in Air Space Intelligence without paying upfront for the warrant. Judge the deal on delays avoided and whether the FAA can still switch vendors.</p>
+            <div class="story-source">
+                <a href="https://www.faa.gov/newsroom/trumps-transportation-department-signs-groundbreaking-deal-air-space-intelligence-smart" target="_blank">Source: faa.gov →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">⚡</span> Xcel’s data-center deal calls for 4.4 GW of new generation</h3>
+            <p>The 20-year agreement comes with roughly $8 billion in planned investment. The clause to watch in the regulatory filing: how much of the new cost stays with the data-center customer if demand falls short.</p>
+            <div class="story-source">
+                <a href="https://www.sec.gov/Archives/edgar/data/72903/000007290326000195/xel-20261230.htm" target="_blank">Source: sec.gov →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🎙️</span> Qwen splits voice AI into three models</h3>
+            <p>Alibaba’s Qwen-Audio-4 separates live conversation, transcription, and speech synthesis. Test the live model with someone who interrupts mid-sentence; that's where voice demos usually fall apart.</p>
+            <div class="story-source">
+                <a href="https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts" target="_blank">Source: marktechpost.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">👓</span> Gobi’s AI glasses keep the transcript</h3>
+            <p>Gobi Sense is designed to discard raw audio and pictures within 48 hours while keeping the transcript. Deleting the recording doesn’t do much for privacy if the sensitive part lives on as searchable text.</p>
+            <div class="story-source">
+                <a href="https://vr.org/articles/gobi-sense-glasses-remember-your-day-ces-2027" target="_blank">Source: vr.org →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🏢</span> Tencent tells every core business to get into AI</h3>
+            <p>Tencent’s New Year letter makes AI a company-wide priority but names no budget or launch. I’d watch for a feature that ships inside WeChat or a major game, not another internal mandate.</p>
+            <div class="story-source">
+                <a href="https://shattered.io/tencent-ai-overhaul-2027-three-priorities-no-budget-dec-31" target="_blank">Source: shattered.io →</a>
+            </div>
+        </div>
+
+
+        <a href="https://x.com/marcopapa99/status/2138958973265166528" target="_blank" class="x-post-link">
+            View original post on X →
+        </a>
+    </main>
+    <footer>
+        <p>© 2026 <a href="../">marcopapa.ai</a></p>
+    </footer>
+</body>
+</html>

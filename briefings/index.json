@@ -1,6 +1,17 @@
 {
   "months": [
     {
+      "label": "January 2027",
+      "briefings": [
+        {
+          "date": "January 1, 2027",
+          "file": "2027-01-01.html",
+          "title": "Anthropic discloses two Claude privacy i, River-1-Base makes a big open-weight bet, Musk pitches Grok 5 as an AI research to",
+          "stories": 10
+        }
+      ]
+    },
+    {
       "label": "December 2026",
       "briefings": [
         {
