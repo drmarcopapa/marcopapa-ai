@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Briefing — January 2, 2027 | marcopapa.ai</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #0a0a0c;
+            --surface: #121216;
+            --border: #2a2a32;
+            --text: #e8e8ec;
+            --text-dim: #8888a0;
+            --accent: #3b82f6;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            min-height: 100vh;
+            line-height: 1.6;
+        }
+        header {
+            border-bottom: 1px solid var(--border);
+            padding: 0 2rem;
+            position: sticky;
+            top: 0;
+            background: rgba(10, 10, 12, 0.92);
+            backdrop-filter: blur(12px);
+            z-index: 100;
+        }
+        .header-inner {
+            max-width: 900px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 64px;
+        }
+        .logo {
+            font-family: 'Space Mono', monospace;
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--text);
+            text-decoration: none;
+        }
+        .logo span { color: var(--accent); }
+        .back-link {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.85rem;
+            color: var(--accent);
+            text-decoration: none;
+        }
+        .back-link:hover { text-decoration: underline; }
+        main {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+        }
+        .briefing-date {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.8rem;
+            color: var(--accent);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 0.8rem;
+        }
+        h1 {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+            letter-spacing: -0.5px;
+        }
+        .briefing-meta {
+            color: var(--text-dim);
+            font-size: 0.9rem;
+            margin-bottom: 2.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid var(--border);
+        }
+        .briefing-meta a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+        .story {
+            margin-bottom: 2rem;
+            padding: 1.5rem;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+        }
+        .story-emoji {
+            font-size: 1.3rem;
+            margin-right: 8px;
+        }
+        .story h3 {
+            font-size: 1.1rem;
+            margin-bottom: 0.6rem;
+            display: inline;
+        }
+        .story p {
+            color: var(--text-dim);
+            line-height: 1.7;
+            margin-top: 0.6rem;
+        }
+        .story-source {
+            margin-top: 0.8rem;
+        }
+        .story-source a {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.8rem;
+            color: var(--accent);
+            text-decoration: none;
+            word-break: break-all;
+        }
+        .story-source a:hover { text-decoration: underline; }
+        .x-post-link {
+            display: inline-block;
+            margin-top: 2rem;
+            font-family: 'Space Mono', monospace;
+            font-size: 0.85rem;
+            color: var(--text);
+            background: var(--surface);
+            border: 1px solid var(--border);
+            padding: 10px 18px;
+            border-radius: 6px;
+            text-decoration: none;
+            transition: all 0.2s;
+        }
+        .x-post-link:hover {
+            border-color: var(--accent);
+        }
+        footer {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem;
+            border-top: 1px solid var(--border);
+            text-align: center;
+        }
+        footer p {
+            font-size: 0.8rem;
+            color: var(--text-dim);
+            font-family: 'Space Mono', monospace;
+        }
+        footer a { color: var(--text-dim); text-decoration: none; }
+        footer a:hover { color: var(--accent); }
+        @media (max-width: 640px) {
+            h1 { font-size: 1.5rem; }
+            .story { padding: 1rem; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-inner">
+            <a href="../" class="logo">marcopapa<span>.ai</span></a>
+            <a href="../#briefings" class="back-link">← All Briefings</a>
+        </div>
+    </header>
+    <main>
+        <div class="briefing-date">January 2, 2027</div>
+        <h1>🤖 AI Briefing</h1>
+        <div class="briefing-meta">
+            10 stories · By <a href="https://x.com/marcopapa99" target="_blank">@marcopapa99</a> · CS Faculty building with AI daily
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">⚡</span> DeepSeek Flash gets faster on one DGX Spark</h3>
+            <p>Mia’s AI Lab reports 55.5 tokens/sec on one Spark, up from 34, without further reducing model precision. Before you budget for a second box, rerun the workload on the first.</p>
+            <div class="story-source">
+                <a href="https://x.com/MiaAI_lab/status/2139029656900661339" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🎮</span> Grok 5 gets an early gaming vote</h3>
+            <p>Mia’s AI Lab prefers it to Astra and Neon for gaming, but hasn’t published results yet. Give all three the same repo, the same broken mechanic, and the same budget; then show which patch actually works.</p>
+            <div class="story-source">
+                <a href="https://x.com/MiaAI_lab/status/2139190482576294026" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🛠️</span> C++ vs. Rust, now with a Grok 5 cameo</h3>
+            <p>Ivan Fioravanti used Grok 5’s short reported training run to take a swipe at Rust. A training timeline isn’t a language benchmark: compare kernel coverage, profiler output, and the work it takes to keep the stack running.</p>
+            <div class="story-source">
+                <a href="https://x.com/ivanfioravanti/status/2139036428109488139" target="_blank">Source: x.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🔁</span> Arcee loops layers instead of adding more weights</h3>
+            <p>Neo-Flash-Base runs its middle 24 layers three times with shared weights. That buys depth without buying more stored parameters, but those extra passes still cost compute. Show me latency at the same quality.</p>
+            <div class="story-source">
+                <a href="https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base" target="_blank">Source: arcee.ai →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🌊</span> River trained an open-weight model with a four-person team</h3>
+            <p>River says the run took about 60 days and $7.5 million in compute. That’s a small team, not a shoestring budget—and activating only 2% of the weights per token doesn’t make the rest disappear from memory.</p>
+            <div class="story-source">
+                <a href="https://www.euronews.com/2027/01/01/four-people-60-days-could-this-new-ai-model-challenge-the-tech-giants" target="_blank">Source: euronews.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🔒</span> Claude chat titles reached a fraud vendor</h3>
+            <p>Axios reports that Claude sent private conversation titles to Sift. If a title can repeat a prompt verbatim, it’s user content, not harmless telemetry. Put it on the data map and treat it accordingly.</p>
+            <div class="story-source">
+                <a href="https://www.axios.com/2027/01/01/anthropics-data-tracking-scandal-claude" target="_blank">Source: axios.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">⚖️</span> New York’s frontier AI reporting clock starts</h3>
+            <p>The RAISE Act gives covered labs 72 hours to report critical safety incidents. Enterprise buyers should ask who starts that clock, who gets paged, and when customers get told—not just whether the vendor has a policy.</p>
+            <div class="story-source">
+                <a href="https://labs.cloudsecurityalliance.org/research/csa-research-note-raise-act-effective-state-ai-laws-jan2027" target="_blank">Source: labs.cloudsecurityalliance.org →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🧯</span> China’s draft AI law gives regulators a shutdown switch</h3>
+            <p>The proposal pairs developer self-assessments with powers to suspend services. An emergency brake is useful, but it doesn’t answer who independently tests the system before release.</p>
+            <div class="story-source">
+                <a href="https://theinference.org/article/china-drafts-its-first-ai-law-with-fines-up-to-1-5-million-and-shutdown-powers" target="_blank">Source: theinference.org →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">💾</span> AI chip demand drives South Korea’s export surge</h3>
+            <p>Semiconductor exports jumped 258.5% year over year in December, per figures cited by Euronews. You can book accelerators all day; if the memory isn’t there, the cluster still doesn’t ship.</p>
+            <div class="story-source">
+                <a href="https://www.euronews.com/2027/01/01/global-ai-boom-fuels-south-koreas-fastest-export-growth-in-53-years" target="_blank">Source: euronews.com →</a>
+            </div>
+        </div>
+
+        <div class="story">
+            <h3><span class="story-emoji">🖥️</span> Gemma 4 26B shrinks to 14.58 GiB</h3>
+            <p>IteraCompute’s MXFP4 checkpoint fits on a 24 GB card by its weight footprint. That’s not a deployment benchmark: check what’s left for the KV cache and vision inputs at your actual context length.</p>
+            <div class="story-source">
+                <a href="https://huggingface.co/IteraCompute/gemma-4-26B-A4B-MXFP4" target="_blank">Source: huggingface.co →</a>
+            </div>
+        </div>
+
+
+        <a href="https://x.com/marcopapa99/status/2139332622262349908" target="_blank" class="x-post-link">
+            View original post on X →
+        </a>
+    </main>
+    <footer>
+        <p>© 2026 <a href="../">marcopapa.ai</a></p>
+    </footer>
+</body>
+</html>

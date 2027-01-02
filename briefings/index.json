@@ -4,6 +4,12 @@
       "label": "January 2027",
       "briefings": [
         {
+          "date": "January 2, 2027",
+          "file": "2027-01-02.html",
+          "title": "DeepSeek Flash gets faster on one DGX Sp, Grok 5 gets an early gaming vote, C++ vs. Rust, now with a Grok 5 cameo",
+          "stories": 10
+        },
+        {
           "date": "January 1, 2027",
           "file": "2027-01-01.html",
           "title": "Anthropic discloses two Claude privacy i, River-1-Base makes a big open-weight bet, Musk pitches Grok 5 as an AI research to",
